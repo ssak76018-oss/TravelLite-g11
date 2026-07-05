@@ -1,0 +1,487 @@
+/* ==========================================================
+   GLOBAL RESET
+   ========================================================== */
+/* Replace the broad tag lists with this cleaner master setting */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* This targets structural text but allows icon families to inject safely via pseudo-elements */
+body, html, input, select, textarea, button, p, span, a, h1, h2, h3, h4, h5, h6 {
+  font-family: 'Kantumruy Pro', sans-serif;
+}
+
+/* Add this right below your font reset block to ensure Font Awesome takes priority */
+.fa-solid, .fa-regular, .fa-brands, .fas, .far, .fab {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important; /* Required for solid icons to render properly */
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+  overflow-x: hidden; 
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.fa, .fas, .far, .fab, .fa-solid, .fa-regular, .fa-brands,
+.fa-solid::before, .fa-regular::before, .fa-brands::before {
+  font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+  font-weight: 900 !important;
+}
+
+
+/* ==========================================================
+   HERO LAYOUT
+   ========================================================== */
+.hero {
+  position: relative;
+  height: 65vh;
+  min-height: 460px;
+  background-image: url('https://i.pinimg.com/736x/dd/75/1e/dd751e83adc7782c4cc04da54994d837.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(20, 42, 69, 0.45), rgba(0, 0, 0, 0.75));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 60px 20px 20px 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1.3;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* ==========================================================
+   SEARCH ENGINE CONTAINER BOX
+   ========================================================== */
+.search-section {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: -80px auto 50px auto;
+  padding: 0 20px;
+  z-index: 10;
+}
+
+.search-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.trip-type {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.trip-type button {
+  background: #f0f4f8;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  color: #4a5568;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.trip-type button.active, .trip-type button:hover {
+  background: #2b6cb0;
+  color: white;
+}
+
+.flight-form {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  grid-column: span 2;
+}
+
+.flight-form .input-box:nth-child(1),
+.flight-form .input-box:nth-child(2) {
+  grid-column: span 3;
+}
+
+.input-box label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #718096;
+}
+
+.input-box input, .input-box select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  background-color: #fff;
+  transition: border-color 0.3s;
+  height: 46px;
+}
+
+.input-box input:focus, .input-box select:focus {
+  border-color: #2b6cb0;
+}
+
+.search-btn {
+  grid-column: span 2;
+  background: #2b6cb0;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-btn:hover {
+  background: #1a365d;
+}
+
+/* ==========================================================
+   CARD GRID LAYOUTS
+   ========================================================== */
+.flights-section {
+  max-width: 1200px;
+  margin: 0 auto 80px auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.section-title h2 {
+  font-size: 1.75rem;
+  color: #1a365d;
+}
+
+.section-title a {
+  color: #2b6cb0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.flights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.flight-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.flight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.flight-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.flight-info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.top-row h3 {
+  font-size: 1.25rem;
+  color: #2d3748;
+}
+
+.top-row span {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2b6cb0;
+  white-space: nowrap;
+}
+
+.flight-info p {
+  color: #718096;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  height: 45px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  color: #4a5568;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #edf2f7;
+  margin-top: auto; 
+}
+
+.details i {
+  color: #2b6cb0;
+  margin-right: 5px;
+}
+
+.flight-info button {
+  width: 100%;
+  background: #f0f4f8;
+  color: #2b6cb0;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.flight-info button:hover {
+  background: #2b6cb0;
+  color: white;
+}
+
+/* ==========================================================
+   FOOTER SECTION
+   ========================================================== */
+.footer {
+  background: #111827;
+  color: #f3f4f6;
+  padding: 60px 20px 30px;
+  margin-top: auto;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section h2,
+.footer-section h3 {
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.footer-section p,
+.footer-section a {
+  color: #d1d5db;
+  font-size: 14px;
+  line-height: 1.8;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #ffffff;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #374151;
+  margin-top: 40px;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.footer .logo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* ==========================================================
+   SOLID SCROLL FIXED STATE
+   ========================================================== */
+.navbar.navbar-solid {
+  position: fixed;               
+  background: #1a365d !important; 
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  padding: 12px 5%;             
+  animation: smoothNavDown 0.35s ease-out;
+}
+
+@keyframes smoothNavDown {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(0); }
+}
+
+
+
+/* Intermediate Tablet & Laptop Filters */
+@media (max-width: 1100px) and (min-width: 769px) {
+  .flight-form {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .flight-form .input-box:nth-child(1),
+  .flight-form .input-box:nth-child(2),
+  .input-box {
+    grid-column: span 2;
+  }
+  .search-btn {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 992px) and (min-width: 769px) {
+  .hero-content h1 { font-size: 2.5rem; }
+  .flight-form {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .flight-form .input-box:nth-child(1),
+  .flight-form .input-box:nth-child(2),
+  .input-box {
+    grid-column: span 2;
+  }
+  .search-btn { 
+    grid-column: span 4; 
+  }
+}
+
+
+  /* Content Structural Adaptations */
+  .hero { height: 55vh; min-height: 380px; }
+  .hero-content h1 { font-size: 2rem; }
+  .hero-content p { font-size: 1rem; }
+  .search-section { margin-top: -60px; }
+
+  .flight-form {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .flight-form .input-box:nth-child(1),
+  .flight-form .input-box:nth-child(2),
+  .input-box {
+    grid-column: span 2;
+  }
+  .search-btn { 
+    grid-column: span 2; 
+  }
+
+  .section-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .flights-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+/* Compact Mobile Viewports */
+@media (max-width: 480px) {
+  .hero-content h1 { font-size: 1.75rem; }
+  .search-section { margin-top: -40px; padding: 0 15px; }
+  .search-box { padding: 20px 15px; }
+  
+  .trip-type button {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+
+  .flight-form {
+    grid-template-columns: 1fr;
+  }
+  .flight-form .input-box:nth-child(1),
+  .flight-form .input-box:nth-child(2),
+  .input-box,
+  .search-btn {
+    grid-column: span 1;
+  }
+  
+  .top-row h3 { font-size: 1.15rem; }
+  .top-row span { font-size: 1.2rem; }
+}

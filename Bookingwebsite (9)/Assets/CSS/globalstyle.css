@@ -1,0 +1,326 @@
+/* ==========================================================
+   1. CORE RESET & FONTS SYSTEM
+   ========================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html, input, select, textarea, button, p, span, a, h1, h2, h3, h4, h5, h6 {
+  font-family: 'Kantumruy Pro', sans-serif;
+}
+
+/* Font Awesome 6 Priorities */
+.fa-solid, .fa-regular, .fa-brands, .fas, .far, .fab {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important;
+}
+
+/* --- CRITICAL ANTI-OVERLAP RESET BLOCK --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Apply custom font safely */
+body, html, th, td, input, select, textarea, button, p, span, a, h1, h2, h3, h4, h5, h6 {
+  font-family: 'Kantumruy Pro', sans-serif;
+}
+
+body {
+  display: flex !important;           /* Replaced block with flex */
+  flex-direction: column !important;  /* Formats children top-to-bottom */
+  min-height: 100vh !important;       /* Forces body to scale to the screen limit */
+  background: #f5f7fb !important; 
+}
+
+/* Main workspace area expands dynamically to clear out white gaps */
+.profile-container {
+  width: 85%;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 30px;
+  align-items: start;
+  clear: both;
+  flex: 1;                            /* Added: Pushes the footer all the way to the floor */
+}
+
+/* ==========================================================
+   2. REUSABLE WEBSITE NAVIGATION SYSTEM
+   ========================================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease;
+  
+  /* STANDARD PAGE DESIGN LAYOUT (Default fallback) */
+  position: relative; 
+  background: #1A365D;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  --nav-text: #ffffff;
+  --nav-active: #2b6cb0;
+  --profile-bg: rgba(0, 0, 0, 0.05);
+  --profile-border: rgba(0, 0, 0, 0.1);
+}
+
+/* HOMEPAGE TRANSPARENT OVERLAY METHOD */
+.navbar.home-nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: transparent;
+  box-shadow: none;
+  --nav-text: rgba(255, 255, 255, 0.85);
+  --nav-active: #ffffff;
+  --profile-bg: rgba(255, 255, 255, 0.15);
+  --profile-border: rgba(255, 255, 255, 0.2);
+}
+
+.navbar .logo {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Structural Layout Anchors */
+.menu-toggle, 
+.hamburger {
+  display: none;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap; /* Prevents text clipping on medium laptop viewports */
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--nav-text);
+  font-weight: 500;
+  font-size: 1.05rem;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+nav a:hover, 
+.active-tab {
+  color: var(--nav-active) !important;
+  border-bottom: 2px solid var(--nav-active) !important;
+  font-weight: 600;
+}
+
+/* PROFILE BADGES CONTAINER ELEMENTS */
+.small-profile {
+  text-decoration: none;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  background: var(--profile-bg);
+  padding: 6px 16px 6px 6px;
+  border-radius: 30px;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid var(--profile-border);
+  transition: background 0.3s;
+}
+
+.profile:hover {
+  background: rgba(120, 120, 120, 0.1);
+}
+.navbar.home-nav .profile:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.profile img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile span {
+  font-weight: 500;
+  color: var(--nav-text);
+  font-size: 0.95rem;
+}
+
+.small-profile2 {
+  display: none; /* Kept safely hidden on desktop layouts */
+  text-decoration: none;
+  color: var(--nav-text);
+  font-size: 1.3rem;
+}
+
+.footer {
+  background: #111827;
+  color: #f3f4f6;
+  padding: 50px 20px 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section h2,
+.footer-section h3 {
+  margin-bottom: 15px;
+}
+
+.footer-section p,
+.footer-section a {
+  color: #d1d5db;
+  font-size: 14px;
+  line-height: 1.8;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #ffffff;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #374151;
+  margin-top: 30px;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.logo-footer {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  /* Keep navbar items row-aligned on mobile so logo is left and hamburger is right */
+  .navbar {
+    flex-direction: row !important; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 5%;
+    position: relative !important;
+    background: #1A365D !important;
+    --nav-text: #ffffff;
+    --nav-active: #2b6cb0;
+    --profile-bg: rgba(0, 0, 0, 0.05);
+    --profile-border: rgba(0, 0, 0, 0.1);
+  }
+
+  /* ACTIVATE THE 3-LINED HAMBURGER ICON */
+  .hamburger {
+    display: block !important; /* Shows the 3 lines on mobile */
+    order: 3; /* Forces hamburger to the far right side */
+    font-size: 1.4rem;
+    color: var(--nav-text);
+    cursor: pointer;
+    padding: 5px;
+  }
+
+  /* Re-align the logo to stay on the left side */
+  .navbar .logo {
+    order: 1;
+  }
+
+  /* Position the main navigation block to act as a full-width vertical dropdown */
+  nav {
+    order: 4;
+    position: absolute;
+    top: 100%; /* Sits exactly under the main navbar line */
+    left: 0;
+    width: 100%;
+    background: #1A365D;
+    padding: 15px 0;
+    
+    /* HIDDEN BY DEFAULT */
+    display: none; 
+    flex-direction: column;
+  }
+
+  /* Stack the Khmer text links vertically inside the dropdown */
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 16px;
+  }
+
+  nav a {
+    width: 100%;
+    text-align: center;
+    padding: 8px 0;
+    font-size: 1.1rem;
+  }
+
+  /* THE TRIGGER LOGIC: When the hidden checkbox is clicked via the hamburger, reveal the menu */
+  .menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+  
+  .menu-toggle:checked {
+    display: none; /* Keep the actual checkbox invisible */
+  }
+
+  /* Pushes the navigation area open when active */
+  .navbar:has(.menu-toggle:checked) nav {
+    display: flex;
+  }
+
+  /* PROFILE POSITIONING (Anchored to the right side next to the hamburger) */
+  .small-profile {
+    order: 2; /* Sits right in the middle between the logo and hamburger */
+    margin-left: auto; /* Pushes itself and the hamburger all the way to the right side */
+    margin-right: 15px; /* Leaves a neat gap before the 3-lined menu button */
+  }
+
+  /* Shrink the profile pill slightly on mobile so it fits beautifully */
+  .profile {
+    padding: 4px 10px 4px 4px;
+    gap: 6px;
+  }
+  .profile img {
+    width: 26px;
+    height: 26px;
+  }
+  .profile span {
+    font-size: 0.85rem;
+  }
+
+  /* Keep secondary layout backup profile icon hidden */
+  .small-profile2 {
+    display: none !important;
+  }
+}

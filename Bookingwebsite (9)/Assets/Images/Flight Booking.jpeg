@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<!-- saved from url=(0033)http://127.0.0.1:5500/flight.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Flight Booking</title>
+
+  <link rel="stylesheet" href="./Flight Booking_files/flight.css">
+
+  <link rel="stylesheet" href="./Flight Booking_files/all.min.css">
+</head>
+
+<body>
+
+ <!-- NAVBAR -->
+  <header class="navbar">
+     <img src="./Flight Booking_files/logo.png" alt="" class="logo">
+
+    <nav>
+      <a href="http://127.0.0.1:5500/flight.html#">Flights</a>
+      <div class="hotel">
+      <a href="http://127.0.0.1:5500/flight.html#">Hotels</a>
+      </div>
+      <a href="http://127.0.0.1:5500/flight.html#">Trains</a>
+      <a href="http://127.0.0.1:5500/flight.html#">Cars</a>
+      <a href="http://127.0.0.1:5500/flight.html#">Attractions</a>
+    </nav>
+
+    <div class="nav-btns">
+      <a href="http://127.0.0.1:5500/login-page.html">
+      <button class="login">Sign In</button>
+      </a>
+      <a href="http://127.0.0.1:5500/sign-up-page.html">
+      <button class="signup">Sign Up</button>
+      </a>
+    </div>
+  </header>
+  
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+      <h1>Book Your Next Flight</h1>
+
+      <p>
+        Find the best flight deals worldwide with comfort,
+        speed, and affordable prices.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- SEARCH BOX -->
+  <section class="search-section">
+
+    <div class="search-box">
+
+      <div class="trip-type">
+        <button class="active">Round Trip</button>
+        <button>One Way</button>
+        <button>Multi City</button>
+      </div>
+
+      <div class="flight-form">
+
+        <div class="input-box">
+          <label>From</label>
+          <input type="text" placeholder="Phnom Penh">
+        </div>
+
+        <div class="input-box">
+          <label>To</label>
+          <input type="text" placeholder="Tokyo">
+        </div>
+
+        <div class="input-box">
+          <label>Departure</label>
+          <input type="date">
+        </div>
+
+        <div class="input-box">
+          <label>Return</label>
+          <input type="date">
+        </div>
+
+        <div class="input-box">
+          <label>Passengers</label>
+
+          <select>
+            <option>1 Adult</option>
+            <option>2 Adults</option>
+            <option>Family</option>
+          </select>
+        </div>
+
+        <button class="search-btn">
+          Search Flights
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- POPULAR FLIGHTS -->
+  <section class="flights-section">
+
+    <div class="section-title">
+      <h2>Popular Flights</h2>
+      <a href="http://127.0.0.1:5500/flight.html#">View All</a>
+    </div>
+
+    <div class="flights-grid">
+
+      <!-- CARD -->
+      <div class="flight-card">
+
+        <div class="flight-image">
+          <img src="./Flight Booking_files/photo-1436491865332-7a61a109cc05" alt="">
+        </div>
+
+        <div class="flight-info">
+
+          <div class="top-row">
+            <h3>Phnom Penh → Tokyo</h3>
+            <span>$420</span>
+          </div>
+
+          <p>
+            Direct flight with premium comfort and modern services.
+          </p>
+
+          <div class="details">
+            <span>
+              <i class="fa-solid fa-plane"></i>
+              6h 30m
+            </span>
+
+            <span>
+              <i class="fa-solid fa-star"></i>
+              4.9
+            </span>
+          </div>
+
+          <button>Book Now</button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="flight-card">
+
+        <div class="flight-image">
+          <img src="./Flight Booking_files/photo-1502920917128-1aa500764cbd" alt="">
+        </div>
+
+        <div class="flight-info">
+
+          <div class="top-row">
+            <h3>Bangkok → Paris</h3>
+            <span>$680</span>
+          </div>
+
+          <p>
+            Luxury international flights with meals and entertainment.
+          </p>
+
+          <div class="details">
+            <span>
+              <i class="fa-solid fa-plane"></i>
+              12h 15m
+            </span>
+
+            <span>
+              <i class="fa-solid fa-star"></i>
+              4.8
+            </span>
+          </div>
+
+          <button>Book Now</button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="flight-card">
+
+        <div class="flight-image">
+          <img src="./Flight Booking_files/photo-1494412574643-ff11b0a5c1c3" alt="">
+        </div>
+
+        <div class="flight-info">
+
+          <div class="top-row">
+            <h3>Singapore → Dubai</h3>
+            <span>$530</span>
+          </div>
+
+          <p>
+            Experience smooth travel with premium airline services.
+          </p>
+
+          <div class="details">
+            <span>
+              <i class="fa-solid fa-plane"></i>
+              8h 20m
+            </span>
+
+            <span>
+              <i class="fa-solid fa-star"></i>
+              5.0
+            </span>
+          </div>
+
+          <button>Book Now</button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>

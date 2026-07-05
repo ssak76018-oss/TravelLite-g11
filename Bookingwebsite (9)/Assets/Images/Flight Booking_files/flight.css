@@ -1,0 +1,316 @@
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f4f7fb;
+  color:#111827;
+}
+.navbar{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  padding:20px 70px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:10;
+}
+
+.logo{
+width: 100px; 
+    }
+
+
+.logo span{
+  color:#ffb400;
+}
+
+nav{
+  display:flex;
+  gap:30px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:16px;
+}
+
+.nav-btns{
+  display:flex;
+  gap:15px;
+}
+
+/* PROFILE */
+.profile{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  background:rgba(255,255,255,0.15);
+  padding:8px 16px;
+  border-radius:50px;
+  backdrop-filter:blur(10px);
+}
+
+.profile img{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+}
+
+.profile span{
+  color:white;
+  font-weight:600;
+}
+
+/* HERO */
+.hero{
+  height:75vh;
+  background:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1800&auto=format&fit=crop')
+  center/cover no-repeat;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  max-width:850px;
+}
+
+.hero-content h1{
+  color:white;
+  font-size:72px;
+  margin-bottom:20px;
+}
+
+.hero-content p{
+  color:#ddd;
+  font-size:22px;
+  line-height:1.6;
+}
+
+/* SEARCH */
+.search-section{
+  margin-top:-80px;
+  position:relative;
+  z-index:5;
+}
+
+.search-box{
+  width:85%;
+  margin:auto;
+  background:white;
+  border-radius:28px;
+  padding:35px;
+  box-shadow:0 10px 40px rgba(0,0,0,0.12);
+}
+
+.trip-type{
+  display:flex;
+  gap:15px;
+  margin-bottom:25px;
+}
+
+.trip-type button{
+  border:none;
+  background:#eef2ff;
+  padding:12px 22px;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.trip-type button.active{
+  background:#1a73ff;
+  color:white;
+}
+
+/* FORM */
+.flight-form{
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:18px;
+}
+
+.input-box{
+  display:flex;
+  flex-direction:column;
+}
+
+.input-box label{
+  margin-bottom:10px;
+  font-weight:600;
+}
+
+.input-box input,
+.input-box select{
+  padding:16px;
+  border:1px solid #dbe2ea;
+  border-radius:12px;
+  outline:none;
+  font-size:15px;
+}
+
+.search-btn{
+  border:none;
+  border-radius:14px;
+  background:#1a73ff;
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* FLIGHTS */
+.flights-section{
+  width:85%;
+  margin:90px auto;
+}
+
+.section-title{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:35px;
+}
+
+.section-title h2{
+  font-size:42px;
+}
+
+.section-title a{
+  text-decoration:none;
+  color:#1a73ff;
+  font-weight:600;
+}
+
+/* GRID */
+.flights-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+/* CARD */
+.flight-card{
+  background:white;
+  border-radius:24px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.flight-card:hover{
+  transform:translateY(-10px);
+}
+
+.flight-image img{
+  width:100%;
+  height:240px;
+  object-fit:cover;
+}
+
+.flight-info{
+  padding:24px;
+}
+
+.top-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:14px;
+}
+
+.top-row h3{
+  font-size:24px;
+}
+
+.top-row span{
+  color:#1a73ff;
+  font-size:24px;
+  font-weight:700;
+}
+
+.flight-info p{
+  color:#666;
+  line-height:1.7;
+  margin-bottom:24px;
+}
+
+.details{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:24px;
+  color:#444;
+}
+
+.flight-info button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:14px;
+  background:#111827;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+
+  .flight-form{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .flights-grid{
+    grid-template-columns:1fr;
+  }
+
+  nav{
+    display:none;
+  }
+}
+
+@media(max-width:700px){
+
+  .navbar{
+    padding:20px;
+  }
+
+  .hero-content h1{
+    font-size:42px;
+  }
+
+  .hero-content p{
+    font-size:18px;
+  }
+
+  .search-box{
+    width:92%;
+    padding:25px;
+  }
+
+  .flight-form{
+    grid-template-columns:1fr;
+  }
+
+  .flights-section{
+    width:92%;
+  }
+}

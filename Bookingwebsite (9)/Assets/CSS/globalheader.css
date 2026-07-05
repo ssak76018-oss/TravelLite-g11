@@ -1,0 +1,247 @@
+/* ==========================================================
+   GLOBAL HEADER RESET & BASE STYLES
+   ========================================================== */
+.global-header-wrap,
+.global-header-wrap * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Kantumruy Pro', sans-serif;
+}
+
+/* ==========================================================
+   NAVBAR BASE LAYER (DESKTOP)
+   ========================================================== */
+.global-header-wrap .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background: transparent;
+  position: absolute; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.global-header-wrap .navbar .logo {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.global-header-wrap .menu-toggle,
+.global-header-wrap .hamburger {
+  display: none;
+}
+
+.global-header-wrap nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* ==========================================================
+   PERFECTLY CENTERED NAVIGATION LINKS
+   ========================================================== */
+@media (min-width: 769px) {
+  /* 1. Turn the navbar into a standard relative grid/flex layout */
+  .global-header-wrap .navbar,
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+  }
+
+  /* 2. Absolute center the nav element itself */
+  .global-header-wrap nav,
+  nav {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    z-index: 5;
+  }
+}
+
+.global-header-wrap nav a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.85); 
+  font-weight: 500;
+  font-size: 1.05rem;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.global-header-wrap nav a:hover {
+  color: #ffffff;
+}
+
+.global-header-wrap .active-tab {
+  color: #ffffff !important;
+  font-weight: 600;
+  border-bottom: 2px solid #ffffff !important;
+}
+
+/* Profile Pill Box (Desktop) */
+.global-header-wrap .profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 16px 6px 6px;
+  border-radius: 30px;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: background 0.3s;
+}
+
+.global-header-wrap .profile:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.global-header-wrap .profile img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.global-header-wrap .profile span {
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.global-header-wrap .small-profile2 {
+  display: none;
+}
+
+/* Dynamic JS Sticky Scroll State */
+.global-header-wrap .navbar.navbar-solid {
+  position: fixed;               
+  background: #1a365d !important; 
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
+  padding: 12px 5% !important;             
+}
+
+/* ==========================================================
+   COMPACT MOBILE & TABLET DROPDOWN LAYOUT
+   ========================================================== */
+@media (max-width: 768px) {
+  .global-header-wrap .navbar {
+    background: #1a365d !important;
+    padding: 14px 5% !important; /* Slightly tighter top navbar height */
+    position: absolute;
+  }
+
+  .global-header-wrap .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 22px; /* Marginally scaled down icon */
+    height: 16px;
+    cursor: pointer;
+    z-index: 1001;
+  }
+
+  .global-header-wrap .hamburger span {
+    display: block;
+    height: 2.5px;
+    width: 100%;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+
+  .global-header-wrap .navbar-right-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .global-header-wrap nav {
+    display: none; 
+    flex-direction: column !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    width: 100% !important;
+    background: #1a365d !important;
+    padding: 0 0 15px 0 !important; /* Reduced bottom empty space */
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+    align-items: center !important;
+    gap: 0 !important;
+  }
+
+  /* Made links smaller and reduced padding to prevent stretching */
+  .global-header-wrap nav a {
+    width: 100% !important;
+    text-align: center !important;
+    color: #ffffff !important;
+    padding: 10px 20px !important; /* Squeezed padding height down from 14px */
+    font-size: 0.98rem !important;  /* Adjusted font size down from 1.1rem */
+    border-bottom: none !important;
+    font-weight: 500 !important;
+  }
+
+  /* Clean spacing adjustments for active tab divider layout */
+  .global-header-wrap nav a.active-tab {
+    color: #3b6695 !important; 
+    border-bottom: 1px solid #23426f !important; 
+    padding-bottom: 12px !important;
+    margin-bottom: 6px !important;
+  }
+
+  .global-header-wrap .profile {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 5px 12px 5px 5px;
+    border-radius: 30px;
+  }
+  
+  .global-header-wrap .profile img {
+    width: 28px; /* Slightly smaller profile image for a cleaner mobile look */
+    height: 28px;
+  }
+
+  .global-header-wrap .profile span {
+    font-size: 0.88rem;
+  }
+
+  .global-header-wrap .small-profile2 {
+    display: block !important;
+    text-decoration: none;
+  }
+
+  .global-header-wrap .small-profile {
+    display: none !important;
+  }
+
+  .global-header-wrap .menu-toggle:checked ~ nav {
+    display: flex !important;
+  }
+
+  /* Hamburger menu transformations */
+  .global-header-wrap .menu-toggle:checked ~ .navbar-right-group .hamburger span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+  .global-header-wrap .menu-toggle:checked ~ .navbar-right-group .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+  .global-header-wrap .menu-toggle:checked ~ .navbar-right-group .hamburger span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+}
+
+@media (max-width: 480px) {
+  .global-header-wrap .navbar {
+    padding: 12px 4% !important;
+  }
+}

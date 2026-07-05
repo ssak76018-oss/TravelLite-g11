@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Car Rentals - Travelite</title>
+
+  <!-- Linking the car CSS file -->
+  <link rel="stylesheet" href="./Assets/CSS/carsdetail/car.css">
+  <link rel="stylesheet" href="./Assets/CSS/globalheader.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true
+    });
+  </script>
+
+  <script src="./Assets/JS/car.js"></script>
+</head>
+
+<body>
+
+<div class="global-header-wrap">
+  <header class="navbar">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="Travelite Logo" class="logo">
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" hidden>
+
+    <div class="navbar-right-group" style="display: flex; align-items: center; gap: 15px;">
+      
+      <a class="small-profile2" href="profile3.html">
+        <div class="profile">
+          <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+          <span>គណនី</span>
+        </div>
+      </a>
+
+      <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+    </div>
+
+    <nav class="nav-links">
+      <a href="homepage3.html">ទំព័រដើម</a>
+      <a href="flight.html">ជើងហោះហើរ</a>
+      <a href="hotel.html">សណ្ឋាគារ</a>
+      <a href="train.html">រថភ្លើង</a>
+      <a href="car.html" class="active-tab" >រថយន្ត</a>
+      <a href="attraction.html">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </nav>
+
+    <a class="small-profile" href="profile3.html">
+      <div class="profile">
+        <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+        <span>ប្រវត្តិរូប</span>
+      </div>
+    </a>
+  </header>
+</div>
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+      <h1>រចនាដំណើរផ្សងព្រេងតាមរបៀបរបស់អ្នក</h1>
+      <p>សេវាកម្មជួលរថយន្តតម្លៃល្អដាច់គេ! មានរថយន្តក្នុងក្រុងធុនតូច រថយន្តស៊េរីទំនើប និងឡាន SUV សម្រាប់ផ្លូវលំបាក។</p>
+    </div>
+  </section>
+
+  <section class="search-section">
+    <div class="search-box" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="800">
+
+      <div class="car-type-tabs">
+        <button class="active">បើកបរដោយខ្លួនឯង</button>
+        <button>មានអ្នកបើកបរជូន</button>
+        <button>រយៈពេលវែង</button>
+      </div>
+
+      <div class="car-form">
+        <div class="input-box">
+          <label>ទីតាំងទទួល</label>
+          <input type="text" placeholder="City, airport, or station">
+        </div>
+
+        <div class="input-box">
+          <label>ថ្ងៃ និងម៉ោងទទួល</label>
+          <input type="datetime-local">
+        </div>
+
+        <div class="input-box">
+          <label>ថ្ងៃបរិច្ឆេទនិងម៉ោងជូនទៅ</label>
+          <input type="datetime-local">
+        </div>
+
+        <div class="input-box">
+          <label>ប្រភេទរថយន្ត</label>
+          <select>
+            <option>ប្រភេទទាំងអស់</option>
+            <option>ប្រភេទសន្សំសំចៃ​ / ឡានធុនតូច</option>
+            <option>SUV / ឡានធុនកណ្តាល</option>
+            <option>ប្រភេទប្រណីត / ឡានធុនធំ</option>
+          </select>
+        </div>
+
+        <button class="search-btn">
+          ស្វែងរករថយន្ត
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cars-section">
+    <div class="section-title" data-aos="fade-right">
+      <h2>រថយន្តជាប់ចំណាត់</h2>
+      <a href="#">មើលទាំងអស់</a>
+    </div>
+
+    <div class="cars-grid">
+
+      <!-- Car Card 1 -->
+      <div class="car-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=1600&auto=format&fit=crop" alt="Tesla Model S">
+        </div>
+        <div class="car-info">
+          <div class="top-row">
+            <h3>VoltStream Elite</h3>
+            <span>$85<small>/១ ថ្ងៃ</small></span>
+          </div>
+          <p>រថយន្តសេដានអគ្គិសនីលំដាប់ប្រណីត បំពាក់ដោយប្រព័ន្ធបើកបរស្វ័យប្រវត្តវៃឆ្លាត និងសន្ទុះស្ទុះខ្លាំងឥតខ្ចោះ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-gear"></i> ចង្កឹះលេខស្វ័យប្រវត្ត</span>
+            <span><i class="fa-solid fa-bolt"></i> អគ្គិសនី</span>
+            <span><i class="fa-solid fa-user-group"></i> 5 កៅអី</span>
+          </div>
+          <a href="cardetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Car Card 2 -->
+      <div class="car-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1600&auto=format&fit=crop" alt="Ford Explorer SUV">
+        </div>
+        <div class="car-info">
+          <div class="top-row">
+            <h3>TerraX Cruiser 4x4</h3>
+            <span>$65<small>/១ ថ្ងៃ</small></span>
+          </div>
+          <p>ប្រព័ន្ធបើកបរវិលកង់ទាំងបួន (AWD) ដ៏រឹងមាំ រចនាឡើងដើម្បីជម្នះគ្រប់ផ្លូវលំបាកៗប្រកបដោយភាពងាយស្រួល និងសាកសមបំផុតសម្រាប់ការធ្វើដំណើរជាលក្ខណៈគ្រួសារ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-gear"></i> ចង្កឹះលេខស្វ័យប្រវត្ត</span>
+            <span><i class="fa-solid fa-gas-pump"></i> បារាំង</span>
+            <span><i class="fa-solid fa-user-group"></i> 7 កៅអី</span>
+          </div>
+          <a href="cardetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Car Card 3 -->
+      <div class="car-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="car-image">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1600&auto=format&fit=crop" alt="Chevrolet Corvette">
+        </div>
+        <div class="car-info">
+          <div class="top-row">
+            <h3>Apex GT Roadster</h3>
+            <span>$140<small>/១ ថ្ងៃ</small></span>
+          </div>
+          <p>ទាក់ទាញរាល់ក្រសែភ្នែកពេលបើកបរតាមបណ្តោយឆ្នេរសមុទ្រ ជាមួយរថយន្តស្ព័រទំនើបបើកដំបូលលំដាប់ប្រណីត និងមានសមត្ថភាពខ្ពស់មួយនេះ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-gear"></i> ចង្កឹះលេខស្វ័យប្រវត្ត</span>
+            <span><i class="fa-solid fa-gas-pump"></i> ប្រើប្រាស់</span>
+            <span><i class="fa-solid fa-user-group"></i> 2 កៅអី</span>
+          </div>
+          <a href="cardetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <div class="car-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="car-image">
+          <img src="https://i.pinimg.com/736x/e4/1d/11/e41d114568c69147c02ecd656e6b0b3c.jpg" alt="Tesla Model S">
+        </div>
+        <div class="car-info">
+          <div class="top-row">
+            <h3>Bugatti Chiron</h3>
+            <span>$85<small>/១ ថ្ងៃ</small></span>
+          </div>
+          <p>កំពូលរថយន្តស្ព័រ (Hypercar) លំដាប់មហាសេដ្ឋី ដែលមានល្បឿនលឿនបំផុតមួយនៅលើពិភពលោក និងមានតម្លៃរាប់លានដុល្លារ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-gear"></i> ចង្កឹះលេខស្វ័យប្រវត្ត</span>
+            <span><i class="fa-solid fa-bolt"></i> អគ្គិសនី</span>
+            <span><i class="fa-solid fa-user-group"></i> 5 កៅអី</span>
+          </div>
+          <a href="cardetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Car Card 2 -->
+      <div class="car-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="car-image">
+          <img src="https://i.pinimg.com/1200x/eb/b8/87/ebb887617ae3442dd3e7c3b2f98da237.jpg" alt="Ford Explorer SUV">
+        </div>
+        <div class="car-info">
+          <div class="top-row">
+            <h3>Rolls-Royce Phantom</h3>
+            <span>$65<small>/១ ថ្ងៃ</small></span>
+          </div>
+          <p>ស្ដេចនៃរថយន្តប្រណីត (Luxury Sedan) ដែលតំណាងឱ្យវណ្ណៈខ្ពង់ខ្ពស់ ភាពស្ងប់ស្ងាត់ឥតខ្ចោះ និងការរចនាខាងក្នុងយ៉ាងប្រណីតដាច់គេ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-gear"></i> ចង្កឹះលេខស្វ័យប្រវត្ត</span>
+            <span><i class="fa-solid fa-gas-pump"></i> បារាំង</span>
+            <span><i class="fa-solid fa-user-group"></i> 7 កៅអី</span>
+          </div>
+          <a href="cardetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Car Card 3 -->
+      <div class="car-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="car-image">
+          <img src="https://i.pinimg.com/736x/0d/27/83/0d2783f4f72f8e511072053c14e95238.jpg" alt="Chevrolet Corvette">
+        </div>
+        <div class="car-info">
+          <div class="top-row">
+            <h3>Porsche 911 GT3 RS</h3>
+            <span>$140<small>/១ ថ្ងៃ</small></span>
+          </div>
+          <p>រថយន្តស្ព័រអាល្លឺម៉ង់ដ៏ល្បីល្បាញ ដែលរចនាឡើងជាពិសេសសម្រាប់ល្បឿន និងការបើកបរយ៉ាងស្អិតជាប់ផ្លូវ ពេញនិយមខ្លាំងសម្រាប់អ្នកស្រលាញ់ការប្រណាំងឡាន។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-gear"></i> ចង្កឹះលេខស្វ័យប្រវត្ត</span>
+            <span><i class="fa-solid fa-gas-pump"></i> ប្រើប្រាស់</span>
+            <span><i class="fa-solid fa-user-group"></i> 2 កៅអី</span>
+          </div>
+          <a href="cardetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <div class="car-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="car-image">
+          <img src="https://i.pinimg.com/736x/49/a8/a8/49a8a8a36efc16fd11638c544cda64e9.jpg" alt="Tesla Model S">
+        </div>
+        <div class="car-info">
+          <div class="top-row">
+            <h3>Tesla Model S Plaid</h3>
+            <span>$85<small>/១ ថ្ងៃ</small></span>
+          </div>
+          <p>រថយន្តអគ្គិសនី (EV) សេដាន ដែលមានកម្លាំងស្ទុះខ្លាំង និងបច្ចេកវិទ្យាទំនើបខ្ពស់ អាចរត់ពីល្បឿន ០ ទៅ ១០០ គីឡូម៉ែត្រ/ម៉ោង ត្រឹមពេលប្រហែល ២ វិនាទីប៉ុណ្ណោះ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-gear"></i> ចង្កឹះលេខស្វ័យប្រវត្ត</span>
+            <span><i class="fa-solid fa-bolt"></i> អគ្គិសនី</span>
+            <span><i class="fa-solid fa-user-group"></i> 5 កៅអី</span>
+          </div>
+          <a href="cardetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Car Card 2 -->
+      <div class="car-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="car-image">
+          <img src="https://i.pinimg.com/736x/e9/ed/2a/e9ed2a3ecdaac8ebd760dd571b12694c.jpg" alt="Ford Explorer SUV">
+        </div>
+        <div class="car-info">
+          <div class="top-row">
+            <h3>Land Rover Range Rover</h3>
+            <span>$65<small>/១ ថ្ងៃ</small></span>
+          </div>
+          <p>កំពូលរថយន្ត SUV ខ្នាតធំ បែបប្រណីតភាព និងផាសុកភាពខ្ពស់ ដែលអាចបើកបរបានគ្រប់ស្ថានភាពផ្លូវ (Off-road) និងពេញនិយមខ្លាំងនៅកម្ពុជា។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-gear"></i> ចង្កឹះលេខស្វ័យប្រវត្ត</span>
+            <span><i class="fa-solid fa-gas-pump"></i> បារាំង</span>
+            <span><i class="fa-solid fa-user-group"></i> 7 កៅអី</span>
+          </div>
+          <a href="cardetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Car Card 3 -->
+      <div class="car-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="car-image">
+          <img src="https://i.pinimg.com/736x/c0/7b/19/c07b1929b0d2a15a7b08e1916370173b.jpg" alt="Chevrolet Corvette">
+        </div>
+        <div class="car-info">
+          <div class="top-row">
+            <h3>Mercedes-Benz G-Class (G-Wagon)</h3>
+            <span>$140<small>/១ ថ្ងៃ</small></span>
+          </div>
+          <p>រថយន្ត Off-road រាងប្រអប់ដ៏រឹងមាំ និងមានអំណាច ដែលរួមបញ្ចូលគ្នារវាងភាពធន់ ស៊ីវិល័យ និងពេញនិយមបំផុតសម្រាប់តារាល្បីៗ និងបុគ្គលជោគជ័យ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-gear"></i> ចង្កឹះលេខស្វ័យប្រវត្ត</span>
+            <span><i class="fa-solid fa-gas-pump"></i> ប្រើប្រាស់</span>
+            <span><i class="fa-solid fa-user-group"></i> 2 កៅអី</span>
+          </div>
+          <a href="cardetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true
+    });
+  </script>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="logo">TRAVELITE</h2>
+        <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>តំណភ្ជាប់រហ័ស</h3>
+        <ul>
+          <li><a href="#">ទំព័រដើម</a></li>
+          <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+          <li><a href="#">ការកក់ទុក</a></li>
+          <li><a href="#">ការផ្តល់ជូនពិសេស</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ផ្នែកគាំទ្រ</h3>
+        <ul>
+          <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+          <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+          <li><a href="#">លក្ខខណ្ឌផ្សេងៗ</a></li>
+          <li><a href="#">គោលការណ៍ឯកជនភាព</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ទាក់ទងមកយើង</h3>
+        <p>អ៊ីមែល៖ support@travelite.com</p>
+        <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+        <div class="social-icons">
+          <a href="#">ហ្វេសប៊ុក (Facebook)</a>
+          <a href="#">អ៊ិនស្តាក្រាម (Instagram)</a>
+          <a href="#">ធ្វីតធ័រ (Twitter)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </div>
+  </footer>
+</body>
+</html>

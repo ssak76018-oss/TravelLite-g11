@@ -1,0 +1,529 @@
+/* ==========================================================
+   GLOBAL RESET & FONTS
+   ========================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f7fafc; /* Switched to a soft off-white to make cards pop */
+  color: #2d3748;
+  font-family: 'Kantumruy Pro', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ensure Font Awesome takes absolute font weight priority */
+.fa-solid, .fa-regular, .fa-brands, .fas, .far, .fab {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important;
+}
+
+/* ==========================================================
+   MODERN REORGANIZED HEADER
+   ========================================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background: blue; /* Clean white backdrop for clear text contrast */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: relative; /* Fixed the overlapping layout issue */
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #4a5568; /* Readable dark grey over white navbar */
+  font-weight: 500;
+  font-size: 1rem;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.25s ease;
+}
+
+nav a:hover {
+  color: #2b6cb0; /* Accent deep blue matching theme */
+}
+
+/* Elegant Underlined Active Tab State */
+.active-tab {
+  color: #2b6cb0 !important;
+  font-weight: 600;
+  border-bottom: 2px solid #2b6cb0 !important;
+}
+
+/* Modern High-Contrast Profile Badge */
+.profile-wrapper {
+  text-decoration: none;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  background: #f7fafc;
+  padding: 6px 14px 6px 6px;
+  border-radius: 50px;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+}
+
+.profile:hover {
+  background: #edf2f7;
+  border-color: #cbd5e0;
+}
+
+.profile img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.profile span {
+  font-weight: 600;
+  color: #4a5568;
+  font-size: 0.9rem;
+}
+
+/* Hidden elements clean-up */
+.menu-toggle, .hamburger, .small-profile2 {
+  display: none;
+}
+
+/* ==========================================================================
+   BOOKING & CONTAINER ALIGNMENTS
+   ========================================================================== */
+.booking-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 7fr 4fr;
+  gap: 30px;
+  width: 100%;
+}
+
+.booking-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+  margin-bottom: 25px;
+  border: 1px solid #edf2f7;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  color: #1a365d;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.grid-2-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* GALLERY & AMENITIES CONFIGURATION */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+  height: 320px;
+}
+
+.main-img img, .sub-imgs img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.sub-imgs {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 12px;
+}
+
+.amenities-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.tag {
+  background: #ebf8ff;
+  color: #2b6cb0;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* TIME SLOTS SELECTOR STYLE */
+.time-slots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.time-slot-item {
+  cursor: pointer;
+}
+
+.time-slot-item input {
+  display: none;
+}
+
+.time-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  text-align: center;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.time-box strong {
+  font-size: 1rem;
+  color: #2d3748;
+}
+
+.time-box span {
+  font-size: 0.75rem;
+  color: #718096;
+  margin-top: 4px;
+}
+
+.time-slot-item input:checked + .time-box {
+  border-color: #2b6cb0;
+  background-color: #ebf8ff;
+  color: #2b6cb0;
+}
+
+.time-slot-item input:checked + .time-box strong {
+  color: #2b6cb0;
+}
+
+.input-box input, .input-box select {
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+.input-box input:focus, .input-box select:focus {
+  outline: none;
+  border-color: #2b6cb0;
+  box-shadow: 0 0 0 3px rgba(43, 108, 176, 0.1);
+}
+
+/* SEAT CLASS OPTIONS CONFIGURATION */
+.airline-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.airline-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.airline-item:hover {
+  border-color: #2b6cb0;
+  background-color: #f7fafc;
+}
+
+.airline-item input[type="radio"] {
+  accent-color: #2b6cb0;
+}
+
+.room-row-layout {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.room-preview-thumb {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.airline-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-weight: 600;
+}
+
+.airline-name {
+  color: #2d3748;
+  font-size: 1.05rem;
+}
+
+.airline-price {
+  color: #2b6cb0;
+  font-size: 1.2rem;
+}
+
+.conditions-list {
+  list-style: none;
+  padding: 0;
+}
+
+.conditions-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.text-blue { color: #2b6cb0; }
+.text-orange { color: #dd6b20; }
+
+/* STICKY SUMMARY SIDEBAR */
+.booking-right-summary {
+  position: sticky;
+  top: 30px;
+}
+
+.summary-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border-top: 5px solid #2b6cb0;
+  border-left: 1px solid #edf2f7;
+  border-right: 1px solid #edf2f7;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.summary-card h3 {
+  color: #1a365d;
+  margin-bottom: 15px;
+}
+
+.summary-route {
+  margin: 15px 0;
+}
+
+.summary-route p {
+  font-size: 0.85rem;
+  color: #718096;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+.total-row {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #1a365d;
+  margin-top: 15px;
+}
+
+.checkout-btn {
+  width: 100%;
+  background: #2b6cb0;
+  color: white;
+  border: none;
+  padding: 15px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #1a365d;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #edf2f7;
+  margin: 15px 0;
+}
+
+/* FOOTER STYLING */
+.footer {
+  background: #1a202c;
+  color: #a0aec0;
+  padding: 40px 0 20px 0;
+  margin-top: auto; /* Pushes footer to the absolute bottom of page */
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-section h2.logo {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.footer-section h3 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #a0aec0;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-section ul li a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #2d3748;
+  margin-top: 30px;
+  padding-top: 20px;
+  font-size: 0.9rem;
+}
+
+/* ==========================================================
+   STRICT MOBILE RESPONSIVE QUERIES
+   ========================================================== */
+@media (max-width: 992px) {
+  .booking-container {
+    grid-template-columns: 1fr;
+    margin: 20px auto;
+    gap: 20px;
+  }
+
+  .booking-right-summary {
+    position: relative;
+    top: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 2%;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .grid-2-col {
+    grid-template-columns: 1fr;
+  }
+
+  .room-row-layout {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .room-preview-thumb {
+    width: 100%;
+    height: 140px;
+  }
+
+  .airline-details {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .airline-price {
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    height: 200px;
+  }
+
+  .sub-imgs {
+    display: none;
+  }
+}

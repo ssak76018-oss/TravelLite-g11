@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ការទូទាត់ប្រាក់សណ្ឋាគារ - BookEase</title>
+  
+  <link rel="stylesheet" href="./Assets/CSS/flightsdetail/bookflightsdetail.css">
+  <link rel="stylesheet" href="./Assets/CSS/globalstyle.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+</head>
+
+<body>
+
+<header class="navbar">
+  <label for="menu-toggle" class="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </label>
+
+  <a href="homepage3.html">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="BookEase Logo" class="logo">
+  </a>
+
+  <nav>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle"> 
+    <div class="nav-links">
+      <a href="homepage3.html">ទំព័រដើម</a>
+      <a href="flight.html">ជើងហោះហើរ</a>
+      <a href="hotel.html" class="active-tab">សណ្ឋាគារ</a>
+      <a href="train.html">រថភ្លើង</a>
+      <a href="car.html">រថយន្ត</a>
+      <a href="attraction.html">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </div>
+  </nav>
+
+  <a class="small-profile" href="profile3.html">
+    <div class="profile">
+      <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+      <span>គណនី</span>
+    </div>
+  </a>
+</header>
+
+<main class="booking-container" data-aos="fade-up" data-aos-duration="800">
+  
+  <div class="booking-left">
+    
+    <div class="booking-card">
+      <h2 class="card-title"><i class="fa-solid fa-user"></i> ព័ត៌មានអ្នកស្នាក់នៅចម្បង (Guest Information)</h2>
+      <div class="grid-2-col" style="grid-template-columns: 1fr; gap: 15px;">
+        <div class="input-box" style="grid-column: span 1;">
+          <label>ឈ្មោះពេញ (Full Name matching Passport/ID)</label>
+          <input type="text" placeholder="ឧ. ចាន់ មុន្នី" required>
+        </div>
+        <div class="grid-2-col" style="grid-column: span 1;">
+          <div class="input-box" style="grid-column: span 1;">
+            <label>លេខទូរសព្ទ (Phone Number)</label>
+            <input type="tel" placeholder="+855 ...">
+          </div>
+          <div class="input-box" style="grid-column: span 1;">
+            <label>អ៊ីមែល (Email Address)</label>
+            <input type="email" placeholder="example@mail.com">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-card">
+      <h2 class="card-title"><i class="fa-solid fa-credit-card"></i> វិធីសាស្ត្រទូទាត់ប្រាក់ (Payment Method)</h2>
+      <div class="payment-methods">
+        <label class="payment-radio">
+          <input type="radio" name="payment" value="card" checked>
+          <div class="payment-box">
+            <i class="fa-solid fa-credit-card"></i>
+            <span>កាតឥណទាន (Card / Visa / Mastercard)</span>
+          </div>
+        </label>
+        
+        <label class="payment-radio">
+          <input type="radio" name="payment" value="cash">
+          <div class="payment-box">
+            <i class="fa-solid fa-money-bill-wave"></i>
+            <span>ស្កែនទូទាត់ ABA KHQR (Instant Checkout)</span>
+          </div>
+        </label>
+      </div>
+
+      <!-- Conditional Payment Input Box Elements -->
+      <div id="card-fields" class="grid-2-col" style="margin-top: 20px;">
+        <div class="input-box" style="grid-column: span 2;">
+          <label>លេខកាត (Card Number)</label>
+          <input type="text" placeholder="0000 0000 0000 0000">
+        </div>
+        <div class="input-box" style="grid-column: span 1;">
+          <label>ថ្ងៃផុតកំណត់ (Expiry Date)</label>
+          <input type="text" placeholder="MM/YY">
+        </div>
+        <div class="input-box" style="grid-column: span 1;">
+          <label>លេខសម្ងាត់ CVV</label>
+          <input type="password" placeholder="***">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="booking-right-summary">
+    <div class="summary-card" style="border-top-color: #2b6cb0;">
+      <h3>ពិនិត្យការទូទាត់</h3>
+      <hr>
+      <div class="summary-route">
+        <strong>Deluxe King Room</strong>
+        <p>សណ្ឋាគារលំដាប់ផ្កាយប្រាំ - ក្រុងព្រះសីហនុ</p>
+        <p style="font-size: 0.85rem; color: #4a5568;">ស្នាក់នៅសរុប: ៣ យប់</p>
+      </div>
+      
+      <div class="price-row">
+        <span>តម្លៃបន្ទប់សរុប</span>
+        <span>$255.00</span>
+      </div>
+      <div class="price-row">
+        <span>អាករលើសេវាកម្ម</span>
+        <span>$25.00</span>
+      </div>
+      
+      <hr>
+      <div class="price-row total-row">
+        <span>តម្លៃត្រូវទូទាត់</span>
+        <span>$280.00</span>
+      </div>
+
+      <button class="checkout-btn" id="final-submit-btn">បង់ប្រាក់ឥឡូវនេះ</button>
+    </div>
+  </div>
+
+</main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="logo">TRAVELITE</h2>
+        <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>តំណភ្ជាប់រហ័ស</h3>
+        <ul>
+          <li><a href="#">ទំព័រដើម</a></li>
+          <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+          <li><a href="#">ការកក់ទុក</a></li>
+          <li><a href="#">ការផ្តល់ជូនពិសេស</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ផ្នែកគាំទ្រ</h3>
+        <ul>
+          <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+          <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+          <li><a href="#">លក្ខខណ្ឌផ្សេងៗ</a></li>
+          <li><a href="#">គោលការណ៍ឯកជនភាព</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ទាក់ទងមកយើង</h3>
+        <p>អ៊ីមែល៖ support@travelite.com</p>
+        <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+        <div class="social-icons">
+          <a href="#">ហ្វេសប៊ុក (Facebook)</a>
+          <a href="#">អ៊ិនស្តាក្រាម (Instagram)</a>
+          <a href="#">ធ្វីតធ័រ (Twitter)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </div>
+  </footer>
+
+<script>
+  AOS.init({ once: true });
+
+  const paymentRadios = document.querySelectorAll('input[name="payment"]');
+  const cardFields = document.getElementById('card-fields');
+  const finalBtn = document.getElementById('final-submit-btn');
+
+  paymentRadios.forEach(radio => {
+    radio.addEventListener('change', (e) => {
+      if(e.target.value === 'cash') {
+        cardFields.style.display = 'none';
+      } else {
+        cardFields.style.display = 'grid';
+      }
+    });
+  });
+
+  finalBtn.addEventListener('click', () => {
+    // Redirect direct to your destination success node
+    window.location.href = "homepage3.html";
+  });
+</script>
+</body>
+</html>

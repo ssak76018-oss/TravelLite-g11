@@ -1,0 +1,217 @@
+/* ==========================================================
+   AUTH PAGE GLOBAL & LAYOUT
+   ========================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Kantumruy Pro', sans-serif;
+}
+
+.fa-solid, .fa-regular, .fa-brands, .fas, .far, .fab {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important; /* Required for solid icons to render properly */
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+.auth-container {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  /* A stunning twilight sky color palette generated right in your code */
+background-image: linear-gradient(135deg, #1e3c72 0%, #2a5298 30%, #7f00ff 70%, #ff007f 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+.auth-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(20, 42, 69, 0.65), rgba(0, 0, 0, 0.8));
+  z-index: 1;
+}
+
+/* ==========================================================
+   AUTH CARD
+   ========================================================== */
+.auth-card {
+  position: relative;
+  z-index: 2;
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.auth-header h2 {
+  font-size: 2rem;
+  color: #1a365d;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.auth-header p {
+  color: #718096;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* ==========================================================
+   FORM INPUTS
+   ========================================================== */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-wrapper i {
+  position: absolute;
+  left: 14px;
+  color: #a0aec0;
+  font-size: 1rem;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 12px 12px 12px 42px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+  color: #333;
+}
+
+.input-wrapper input:focus {
+  border-color: #2b6cb0;
+  box-shadow: 0 0 0 3px rgba(43, 108, 176, 0.15);
+}
+
+/* Terms and Conditions Checkbox Alignment */
+.terms-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.terms-check input {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  cursor: pointer;
+  accent-color: #1a73ff;
+}
+
+.terms-check label {
+  font-size: 0.88rem;
+  color: #4a5568;
+  line-height: 1.4;
+  user-select: none;
+}
+
+.terms-check label a {
+  color: #2b6cb0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.terms-check label a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================
+   BUTTONS & FOOTER LINK STATES
+   ========================================================== */
+.auth-btn {
+  background: #1a73ff;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 5px;
+}
+
+.auth-btn:hover {
+  background: #155ecc;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.auth-footer a {
+  color: #2b6cb0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+.back-home {
+  font-size: 0.85rem !important;
+  color: #718096 !important;
+  font-weight: 500 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 5px;
+}
+
+.back-home:hover {
+  color: #1a365d !important;
+  text-decoration: none !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 30px 20px;
+  }
+}

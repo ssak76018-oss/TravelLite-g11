@@ -1,0 +1,407 @@
+/* ==========================================================
+   GLOBAL RESET & BASE STYLES
+   ========================================================== */
+/* Replace the broad tag lists with this cleaner master setting */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* This targets structural text but allows icon families to inject safely via pseudo-elements */
+body, html, input, select, textarea, button, p, span, a, h1, h2, h3, h4, h5, h6 {
+  font-family: 'Kantumruy Pro', sans-serif;
+}
+
+/* Add this right below your font reset block to ensure Font Awesome takes priority */
+.fa-solid, .fa-regular, .fa-brands, .fas, .far, .fab {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important; /* Required for solid icons to render properly */
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+  overflow-x: hidden;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background: transparent;
+  position: absolute; /* Allows header to sit cleanly on top of background image */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+/* Custom logo sizing matching your brand proportions */
+.navbar .logo {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.menu-toggle, 
+.hamburger {
+  display: none;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.85); /* Smooth white nav links over hero */
+  font-weight: 500;
+  font-size: 1.05rem;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* Elegant Underlined Active Tab State */
+.active-tab {
+  color: #ffffff !important;
+  font-weight: 600;
+  border-bottom: 2px solid #ffffff !important;
+}
+
+/* Semi-transparent blur profile badge from your design theme */
+.small-profile {
+  text-decoration: none;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 16px 6px 6px;
+  border-radius: 30px;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: background 0.3s;
+}
+
+.profile:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.profile img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile span {
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.small-profile2 {
+  display: none;
+}
+
+
+
+/* ==========================================================
+   HERO CANVAS SETUP
+   ========================================================== */
+.hero {
+  position: relative;
+  height: 50vh;
+  min-height: 400px;
+  background-image: url('https://i.pinimg.com/736x/53/82/31/538231dcd636639afc5a848467a2c500.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(20, 42, 69, 0.55), rgba(0, 0, 0, 0.75));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1200px;
+  padding: 40px 20px 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  opacity: 0.9;
+}
+
+/* ==========================================================
+   ABOUT STORY WRAPPER
+   ========================================================== */
+.about-container {
+  max-width: 1200px;
+  margin: -50px auto 60px auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 10;
+}
+
+.story-card {
+  background: white;
+  padding: 50px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.story-content h2 {
+  font-size: 2.2rem;
+  color: #1a365d;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.story-content p {
+  color: #4a5568;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.story-image img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* ==========================================================
+   METRICS / STATS SECTION
+   ========================================================== */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.metric-card {
+  background: #2b6cb0;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(43, 108, 176, 0.2);
+}
+
+.metric-card h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.metric-card p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* ==========================================================
+   TEAM SECTION
+   ========================================================== */
+.team-section {
+  margin: 60px 0 70px 0;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.team-title {
+  font-size: 2rem;
+  color: #1a365d;
+  margin-bottom: 45px;
+  display: inline-block;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.team-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 3px;
+  background-color: #2b6cb0; 
+}
+
+.team-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.team-card {
+  background: #fff;
+  border: 1px solid #edf0f5;
+  border-radius: 8px;
+  padding: 30px 15px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.team-img-wrapper {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 18px;
+  background-color: #f1f3f5;
+  border: 1px solid #e9ecef;
+}
+
+.team-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.team-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 8px;
+}
+
+.team-role {
+  font-size: 0.9rem;
+  color: #6c757d;
+  line-height: 1.5;
+}
+
+/* ==========================================================
+   FOOTER (Unified Global)
+   ========================================================== */
+.footer {
+  background: #111827;
+  color: #f3f4f6;
+  padding: 50px 20px 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section h2,
+.footer-section h3 {
+  margin-bottom: 15px;
+}
+
+.footer-section p,
+.footer-section a {
+  color: #d1d5db;
+  font-size: 14px;
+  line-height: 1.8;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #ffffff;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #374151;
+  margin-top: 30px;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+/* ==========================================================
+   RESPONSIVE DESIGN BREAKPOINTS
+   ========================================================== */
+@media (max-width: 1100px) {
+  .story-card { 
+    grid-template-columns: 1fr; 
+    gap: 30px; 
+    padding: 35px; 
+  }
+  .team-grid { 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 25px;
+  }
+}
+
+
+  .hero { 
+    height: auto; 
+    padding: 140px 0 60px 0; 
+  }
+  .hero-content h1 { 
+    font-size: 2.2rem; 
+  }
+  .about-container {
+    margin-top: 20px;
+  }
+  .metrics-grid { 
+    grid-template-columns: 1fr; 
+    gap: 15px;
+  }

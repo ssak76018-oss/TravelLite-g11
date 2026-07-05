@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ការជូនដំណឹង - គេហទំព័រដើរកម្សាន្ត</title>
+  
+
+
+  <!-- Style sheets -->
+ 
+  <link rel="stylesheet" href="./Assets/CSS/profile3.css"/>
+  <link rel="stylesheet" href="./Assets/CSS/wishlist.css"/>
+  <link rel="stylesheet" href="./Assets/CSS/notifications.css"/>
+  <link rel="stylesheet" href="./Assets/CSS/globalstyle.css"/>
+
+
+   <!-- Font Configuration -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+
+<header class="navbar">
+  
+  <!-- REPLACED: This single label serves as both the container and the trigger -->
+  <label for="menu-toggle" class="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </label>
+
+  <!-- 1. BRAND LOGO SECTION -->
+  <a href="homepage3.html">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="BookEase Logo" class="logo">
+  </a>
+
+  <!-- 2. SITE NAVIGATION LINKS SECTION -->
+  <nav>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle"> 
+    <div class="nav-links">
+      <a href="homepage3.html" class="active-tab">ទំព័រដើម</a>
+      <a href="flight.html">ជើងហោះហើរ</a>
+      <a href="hotel.html">សណ្ឋាគារ</a>
+      <a href="train.html">រថភ្លើង</a>
+      <a href="car.html">រថយន្ត</a>
+      <a href="attraction.html">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </div>
+  </nav>
+
+  <!-- 3. USER UTILITY BADGE -->
+  <a class="small-profile" href="profile3.html">
+    <div class="profile">
+      <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+      <span>គណនី</span>
+    </div>
+  </a>
+
+</header>
+
+  <!-- MAIN DASHBOARD CONTAINER -->
+  <main class="profile-container">
+    
+    <!-- LEFT SIDEBAR -->
+    <aside class="profile-sidebar">
+      <h3 class="sidebar-title">ផ្ទាំងគ្រប់គ្រងគណនី</h3>
+      <ul class="sidebar-menu">
+        <li>
+          <a href="profile3.html"><i class="fa-solid fa-user"></i> ព័ត៌មានប្រវត្តិរូប</a>
+        </li>
+        <li class="active">
+          <a href="notifications.html"><i class="fa-solid fa-bell"></i> ការជូនដំណឹង</a>
+        </li>
+        <li>
+          <a href="wishlist.html"><i class="fa-solid fa-heart"></i> បញ្ជីប្រាថ្នាខ្ញុំ</a>
+        </li>
+        <li>
+          <a href="loggingout.html"><i class="fa-solid fa-sign-out-alt"></i> ចាកចេញពីគណនី</a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- RIGHT CONTENT CARD -->
+    <section class="profile-content-card">
+      
+      <div class="card-header-block">
+        <div>
+          <h2>សកម្មភាពថ្មីៗ</h2>
+          <br>
+          <div class="notif-filters">
+            <button class="filter-btn active">ទាំងអស់ (3)</button>
+            <button class="filter-btn">មិនទាន់អាន (1)</button>
+            <button class="filter-btn">ការផ្តល់ជូនពិសេស</button>
+          </div>
+        </div>
+        <button class="mark-read-btn">
+          <i class="fa-solid fa-check-double"></i> សម្គាល់ថាបានអានទាំងអស់
+        </button>
+      </div>
+
+      <!-- NOTIFICATIONS FEED STREAM -->
+      <div class="notifications-list">
+        
+        <!-- Flight Announcement (Unread) -->
+        <div class="notif-item unread">
+          <div class="notif-icon flight">
+            <i class="fa-solid fa-plane-departure"></i>
+          </div>
+          <div class="notif-details">
+            <div class="notif-text">
+              <h4>ការដាស់តឿន៖ តម្លៃសំបុត្រយន្តហោះធ្លាក់ថ្លៃ!</h4>
+              <p>ដំណឹងល្អ! ជើងហោះហើរទៅកាន់ទីក្រុង <strong>តូក្យូ (Tokyo)</strong> បានធ្លាក់ថ្លៃ ១៥%។ សូមបំពេញការកក់របស់អ្នកឥឡូវនេះ ដើម្បីសន្សំថវិការហូតដល់ $90 សម្រាប់ការធ្វើដំណើរខាងមុខនេះ។</p>
+            </div>
+            <span class="notif-time">10 នាទីមុន</span>
+          </div>
+          <div class="unread-indicator-dot"></div>
+        </div>
+
+        <!-- Hotel Confirmation -->
+        <div class="notif-item">
+          <div class="notif-icon hotel">
+            <i class="fa-solid fa-hotel"></i>
+          </div>
+          <div class="notif-details">
+            <div class="notif-text">
+              <h4>ការកក់សណ្ឋាគារត្រូវបានបញ្ជាក់</h4>
+              <p>ការកក់របស់អ្នកនៅសណ្ឋាគារ <em>Grand Bali Resort & Spa</em> ត្រូវបានដំណើរការដោយជោគជ័យ។ មើលព័ត៌មានលម្អិតអំពីការធ្វើដំណើរទាំងស្រុងនៅក្នុងផ្ទាំងគ្រប់គ្រងរបស់អ្នក។</p>
+            </div>
+            <span class="notif-time">3 ម៉ោងមុន</span>
+          </div>
+        </div>
+
+        <!-- Marketing Voucher Promotion -->
+        <div class="notif-item">
+          <div class="notif-icon promo">
+            <i class="fa-solid fa-gift"></i>
+          </div>
+          <div class="notif-details">
+            <div class="notif-text">
+              <h4>រង្វាន់ស្វាគមន៍ត្រូវបានបើកដំណើរការ 🎉</h4>
+              <p>ប័ណ្ណបញ្ចុះតម្លៃ <strong>$60 សម្រាប់ការកក់លើកដំបូង</strong> ត្រូវបានភ្ជាប់ទៅនឹងគណនីរបស់អ្នកហើយ។ សូមប្រើកូដ <span class="promo-code-badge">TRAVELNEW60</span> អំឡុងពេលទូទាត់ប្រាក់។</p>
+            </div>
+            <span class="notif-time">ម្សិលមិញ</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="logo">TRAVELITE</h2>
+        <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>តំណភ្ជាប់រហ័ស</h3>
+        <ul>
+          <li><a href="#">ទំព័រដើម</a></li>
+          <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+          <li><a href="#">ការកក់ទុក</a></li>
+          <li><a href="#">ការផ្តល់ជូនពិសេស</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ផ្នែកគាំទ្រ</h3>
+        <ul>
+          <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+          <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+          <li><a href="#">លក្ខខណ្ឌផ្សេងៗ</a></li>
+          <li><a href="#">គោលការណ៍ឯកជនភាព</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ទាក់ទងមកយើង</h3>
+        <p>អ៊ីមែល៖ support@travelite.com</p>
+        <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+        <div class="social-icons">
+          <a href="#">ហ្វេសប៊ុក (Facebook)</a>
+          <a href="#">អ៊ិនស្តាក្រាម (Instagram)</a>
+          <a href="#">ធ្វីតធ័រ (Twitter)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </div>
+  </footer>
+
+</body>
+</html>

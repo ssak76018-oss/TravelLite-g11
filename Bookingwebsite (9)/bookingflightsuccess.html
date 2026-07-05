@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ការកក់បានជោគជ័យ - BookEase</title>
+  
+  <link rel="stylesheet" href="./Assets/CSS/flightsdetail/bookflightsuccess.css">
+  <link rel="stylesheet" href="./Assets/CSS/globalstyle.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+</head>
+
+<body>
+
+<header class="navbar">
+  
+  <!-- REPLACED: This single label serves as both the container and the trigger -->
+  <label for="menu-toggle" class="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </label>
+
+  <!-- 1. BRAND LOGO SECTION -->
+  <a href="homepage3.html">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="BookEase Logo" class="logo">
+  </a>
+
+  <!-- 2. SITE NAVIGATION LINKS SECTION -->
+  <nav>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle"> 
+    <div class="nav-links">
+      <a href="homepage3.html">ទំព័រដើម</a>
+      <a href="flight.html" class="active-tab">ជើងហោះហើរ</a>
+      <a href="hotel.html">សណ្ឋាគារ</a>
+      <a href="train.html">រថភ្លើង</a>
+      <a href="car.html">រថយន្ត</a>
+      <a href="attraction.html">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </div>
+  </nav>
+
+  <!-- 3. USER UTILITY BADGE -->
+  <a class="small-profile" href="profile3.html">
+    <div class="profile">
+      <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+      <span>គណនី</span>
+    </div>
+  </a>
+
+</header>
+
+  <main class="success-container" data-aos="zoom-in" data-aos-duration="600">
+    
+    <div class="success-header">
+      <div class="checkmark-circle">
+        <i class="fa-solid fa-check"></i>
+      </div>
+      <h1>ការកក់ជើងហោះហើរបានជោគជ័យ!</h1>
+      <p>សូមអរគុណសម្រាប់ការជ្រើសរើសផ្លេតហ្វម Travelite ។ សំបុត្រអេឡិចត្រូនិចរបស់អ្នកត្រូវបានផ្ញើទៅកាន់អ៊ីមែលរបស់អ្នករួចរាល់ហើយ។</p>
+    </div>
+
+    <div class="digital-ticket">
+      <div class="ticket-main">
+        <div class="ticket-top">
+          <span class="airline-brand"><i class="fa-solid fa-plane-departure"></i> Cambodia Angkor Air</span>
+          <span class="flight-class">Economy Class</span>
+        </div>
+        
+        <div class="ticket-route">
+          <div class="airport-code">
+            <h2>PNH</h2>
+            <p>ភ្នំពេញ</p>
+          </div>
+          <div class="flight-path-icon">
+            <p>6ម៉ោង 30នាទី</p>
+            <div class="line-plane">
+              <span class="dot"></span>
+              <hr>
+              <i class="fa-solid fa-plane"></i>
+              <hr>
+              <span class="dot"></span>
+            </div>
+            <p class="flight-type">ជើងហោះហើរត្រង់</p>
+          </div>
+          <div class="airport-code">
+            <h2>NRT</h2>
+            <p>តូក្យូ</p>
+          </div>
+        </div>
+
+        <div class="ticket-details-grid">
+          <div>
+            <label>ឈ្មោះអ្នកដំណើរ</label>
+            <p>PASSENGER NAME</p>
+          </div>
+          <div>
+            <label>លេខកូដកក់សំបុត្រ (PNR)</label>
+            <p class="pnr-code" id="generated-pnr">BE9841A</p>
+          </div>
+          <div>
+            <label>ថ្ងៃខែធ្វើដំណើរ</label>
+            <p>15 កក្កដា 2026</p>
+          </div>
+          <div>
+            <label>ច្រកចេញដំណើរ / ម៉ោង</label>
+            <p>Gate 04 / 08:30 AM</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-stub">
+        <div class="stub-info">
+          <h3>សង្ខេបការទូទាត់</h3>
+          <div class="stub-row">
+            <span>វិធីសាស្ត្រ:</span>
+            <strong id="stub-payment-type">កាតឥណទាន</strong>
+          </div>
+          <div class="stub-row">
+            <span>តម្លៃសរុប:</span>
+            <strong class="ticket-total-price">$465.00</strong>
+          </div>
+        </div>
+        <div class="barcode-wrapper">
+          <i class="fa-solid fa-barcode barcode-icon"></i>
+          <p>TRAVELITE VERIFIED</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="action-row">
+      <button class="btn btn-secondary" onclick="window.print()"><i class="fa-solid fa-print"></i> បោះពុម្ភវិក្កយបត្រ</button>
+      <a href="flight.html" class="btn btn-primary"><i class="fa-solid fa-house"></i> ត្រឡប់ទៅទំព័រដើមវិញ</a>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="logo">TRAVELITE</h2>
+        <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>តំណភ្ជាប់រហ័ស</h3>
+        <ul>
+          <li><a href="#">ទំព័រដើម</a></li>
+          <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+          <li><a href="#">ការកក់ទុក</a></li>
+          <li><a href="#">ការផ្តល់ជូនពិសេស</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ផ្នែកគាំទ្រ</h3>
+        <ul>
+          <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+          <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+          <li><a href="#">លក្ខខណ្ឌផ្សេងៗ</a></li>
+          <li><a href="#">គោលការណ៍ឯកជនភាព</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ទាក់ទងមកយើង</h3>
+        <p>អ៊ីមែល៖ support@travelite.com</p>
+        <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+        <div class="social-icons">
+          <a href="#">ហ្វេសប៊ុក (Facebook)</a>
+          <a href="#">អ៊ិនស្តាក្រាម (Instagram)</a>
+          <a href="#">ធ្វីតធ័រ (Twitter)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </div>
+  </footer>
+  <script>
+    AOS.init({ once: true });
+
+    // JavaScript to dynamic pull local details if parsed
+    window.addEventListener('DOMContentLoaded', () => {
+      // Dynamic logic to automatically randomize booking IDs so every receipt is unique
+      const randomPNR = "BE" + Math.floor(100000 + Math.random() * 900000);
+      document.getElementById('generated-pnr').textContent = randomPNR;
+    });
+  </script>
+</body>
+</html>

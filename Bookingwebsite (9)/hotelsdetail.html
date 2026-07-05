@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>លម្អិតការកក់សណ្ឋាគារ - BookEase</title>
+  
+  <link rel="stylesheet" href="./Assets/CSS/flightsdetail/bookflightsdetail.css">
+  <link rel="stylesheet" href="./Assets/CSS/globalstyle.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+</head>
+
+<body>
+
+<header class="navbar">
+  <label for="menu-toggle" class="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </label>
+
+  <a href="homepage3.html">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="BookEase Logo" class="logo">
+  </a>
+
+  <nav>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle"> 
+    <div class="nav-links">
+      <a href="homepage3.html">ទំព័រដើម</a>
+      <a href="flight.html">ជើងហោះហើរ</a>
+      <a href="hotel.html" class="active-tab">សណ្ឋាគារ</a>
+      <a href="train.html">រថភ្លើង</a>
+      <a href="car.html">រថយន្ត</a>
+      <a href="attraction.html">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </div>
+  </nav>
+
+  <a class="small-profile" href="profile3.html">
+    <div class="profile">
+      <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+      <span>គណនី</span>
+    </div>
+  </a>
+</header>
+
+<main class="booking-container" data-aos="fade-up" data-aos-duration="800">
+  
+  <div class="booking-left">
+    
+    <div class="booking-card">
+      <h2 class="card-title"><i class="fa-solid fa-calendar-days"></i> ជ្រើសរើសថ្ងៃខែស្នាក់នៅ</h2>
+      <div class="grid-2-col">
+        <div class="input-box">
+          <label>ថ្ងៃចូលស្នាក់នៅ (Check-in Date)</label>
+          <input type="date" id="checkin-date" value="2026-07-15">
+        </div>
+        <div class="input-box">
+          <label>ថ្ងៃចាកចេញ (Check-out Date)</label>
+          <input type="date" id="checkout-date" value="2026-07-18">
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-card">
+      <h2 class="card-title"><i class="fa-solid fa-bed"></i> ប្រភេទបន្ទប់ (Room Types)</h2>
+      <p style="color: #718096; margin-bottom: 15px; font-size: 0.9rem;">តម្លៃបង្ហាញសម្រាប់ការស្នាក់នៅមួយយប់</p>
+      
+      <div class="airline-options">
+        <label class="airline-item">
+          <input type="radio" name="room" value="85" data-name="Deluxe King Room" checked>
+          <div class="airline-details">
+            <span class="airline-name"><i class="fa-solid fa-hotel"></i> Deluxe King Room (គ្រែធំ១)</span>
+            <span class="airline-price">$85/យប់</span>
+          </div>
+        </label>
+
+        <label class="airline-item">
+          <input type="radio" name="room" value="130" data-name="Executive Twin Suite">
+          <div class="airline-details">
+            <span class="airline-name"><i class="fa-solid fa-hotel"></i> Executive Twin Suite (គ្រែពីរ)</span>
+            <span class="airline-price">$130/យប់</span>
+          </div>
+        </label>
+
+        <label class="airline-item">
+          <input type="radio" name="room" value="250" data-name="Presidential Luxury Ocean View">
+          <div class="airline-details">
+            <span class="airline-name"><i class="fa-solid fa-crown"></i> Presidential Luxury Ocean View</span>
+            <span class="airline-price">$250/យប់</span>
+          </div>
+        </label>
+      </div>
+    </div>
+
+    <div class="booking-card">
+      <h2 class="card-title"><i class="fa-solid fa-circle-info"></i> អត្ថប្រយោជន៍ និងលក្ខខណ្ឌ (Hotel Policies)</h2>
+      <ul class="conditions-list">
+        <li><i class="fa-solid fa-utensils text-blue"></i> រួមបញ្ចូលអាហារពេលព្រឹកហ្វ្រី (Free Buffet Breakfast)</li>
+        <li><i class="fa-solid fa-wifi text-blue"></i> ប្រព័ន្ធអ៊ីនធឺណិតល្បឿនលឿន (Complimentary High-Speed Wi-Fi)</li>
+        <li><i class="fa-solid fa-rotate-left text-orange"></i> អាចផ្លាស់ប្តូរថ្ងៃកក់បានដោយសេរីមុន ២៤ម៉ោង</li>
+        <li><i class="fa-solid fa-ban text-red"></i> ការលុបចោលការកក់មិនអាចបង្វរលុយវិញបានទេ (Non-Refundable)</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="booking-right-summary">
+    <div class="summary-card">
+      <h3>សង្ខេបការកក់បន្ទប់</h3>
+      <hr>
+      <div class="summary-route">
+        <strong id="summary-hotel-title">Deluxe King Room</strong>
+        <p>សណ្ឋាគារលំដាប់ផ្កាយប្រាំ - ក្រុងព្រះសីហនុ</p>
+        <p style="font-size: 0.85rem; color: #4a5568;" id="summary-dates-display">កាលបរិច្ឆេទ: 15 កក្កដា 2026</p>
+      </div>
+      
+      <div class="price-row">
+        <span>តម្លៃបន្ទប់សរុប (<span id="night-count">3</span> យប់)</span>
+        <span id="base-price-display">$255.00</span>
+      </div>
+      <div class="price-row">
+        <span>អាករលើតម្លៃបន្ថែម និងសេវាកម្ម (Tax & VAT)</span>
+        <span>$25.00</span>
+      </div>
+      
+      <hr>
+      <div class="price-row total-row">
+        <span>តម្លៃសរុប (Total with Tax)</span>
+        <span id="total-price-display">$280.00</span>
+      </div>
+
+      <button class="checkout-btn" id="next-payment-btn">បន្តទៅកាន់ការបង់ប្រាក់</button>
+    </div>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h2 class="logo">TRAVELITE</h2>
+      <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+    </div>
+    <div class="footer-section">
+      <h3>តំណភ្ជាប់រហ័ស</h3>
+      <ul>
+        <li><a href="#">ទំព័រដើម</a></li>
+        <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+        <li><a href="#">ការកក់ទុក</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>ផ្នែកគាំទ្រ</h3>
+      <ul>
+        <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+        <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>ទាក់ទងមកយើង</h3>
+      <p>អ៊ីមែល៖ support@travelite.com</p>
+      <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+  </div>
+</footer>
+
+<script>
+  AOS.init({ once: true });
+
+  const roomRadios = document.querySelectorAll('input[name="room"]');
+  const basePriceDisplay = document.getElementById('base-price-display');
+  const totalPriceDisplay = document.getElementById('total-price-display');
+  const hotelTitleDisplay = document.getElementById('summary-hotel-title');
+  const checkinInput = document.getElementById('checkin-date');
+  const checkoutInput = document.getElementById('checkout-date');
+  const datesDisplay = document.getElementById('summary-dates-display');
+  const nightCountDisplay = document.getElementById('night-count');
+  const nextBtn = document.getElementById('next-payment-btn');
+
+  const VAT_FEES = 25;
+
+  function updateHotelSummary() {
+    let selectedRoom = document.querySelector('input[name="room"]:checked');
+    let pricePerNight = parseFloat(selectedRoom.value);
+    let roomName = selectedRoom.getAttribute('data-name');
+    
+    let d1 = new Date(checkinInput.value);
+    let d2 = new Date(checkoutInput.value);
+    let timeDiff = d2.getTime() - d1.getTime();
+    let nights = Math.ceil(timeDiff / (1000 * 3600 * 24)) || 1;
+    if(nights <= 0) nights = 1;
+
+    let baseTotal = pricePerNight * nights;
+
+    hotelTitleDisplay.textContent = roomName;
+    nightCountDisplay.textContent = nights;
+    basePriceDisplay.textContent = `$${baseTotal.toFixed(2)}`;
+    totalPriceDisplay.textContent = `$${(baseTotal + VAT_FEES).toFixed(2)}`;
+    
+    if (checkinInput.value && checkoutInput.value) {
+      datesDisplay.textContent = `ការស្នាក់នៅ: ${checkinInput.value} ដល់ ${checkoutInput.value}`;
+    }
+  }
+
+  roomRadios.forEach(radio => radio.addEventListener('change', updateHotelSummary));
+  checkinInput.addEventListener('change', updateHotelSummary);
+  checkoutInput.addEventListener('change', updateHotelSummary);
+
+  updateHotelSummary();
+
+  nextBtn.addEventListener('click', () => {
+    window.location.href = "hotelpayment.html";
+  });
+</script>
+</body>
+</html>

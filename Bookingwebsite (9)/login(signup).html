@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ចូលប្រើប្រាស់ - គេហទំព័រដើរកម្សាន្ត</title>
+  
+  <!-- External CSS -->
+  <link rel="stylesheet" href="./Assets/CSS/logindetails/loginsignup.css"/>
+  
+  <!-- Google Fonts for Khmer Language -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-overlay"></div>
+    
+    <div class="auth-card">
+      <div class="auth-header">
+        <h2>ស្វាគមន៍ការត្រឡប់មកវិញ</h2>
+        <p>ចូលប្រើប្រាស់ដើម្បីគ្រប់គ្រងដំណើរកម្សាន្តរបស់អ្នក និងស្វែងរកការផ្តល់ជូនថ្មីៗ។</p>
+      </div>
+
+      <form class="auth-form" action="homepage3.html" method="POST">
+        <!-- Email Input -->
+        <div class="input-group">
+          <label for="email">អាសយដ្ឋានអ៊ីមែល</label>
+          <div class="input-wrapper">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" id="email" placeholder="បញ្ចូលអ៊ីមែលរបស់អ្នក" required>
+          </div>
+        </div>
+
+        <!-- Password Input -->
+        <div class="input-group">
+          <div class="label-row">
+            <label for="password">ពាក្យសម្ងាត់</label>
+            <a href="forget-password-page.html" class="forgot-link">ភ្លេចពាក្យសម្ងាត់?</a>
+          </div>
+          <div class="input-wrapper">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="password" placeholder="បញ្ចូលពាក្យសម្ងាត់របស់អ្នក" required>
+          </div>
+        </div>
+
+        <!-- Options Container -->
+        <div class="remember-me">
+          <input type="checkbox" id="remember">
+          <label for="remember">ចងចាំខ្ញុំនៅលើឧបករណ៍នេះ</label>
+        </div>
+
+        <!-- Main Form Submit Button -->
+        <a href="homepage3.html"><button type="button" class="auth-btn">ចូលប្រើប្រាស់</button></a>
+        <!-- Social Separation Line -->
+        <div class="social-divider">
+          <span>ឬចូលប្រើប្រាស់ជាមួយ</span>
+        </div>
+
+        <!-- Social Icons Row -->
+<!-- Social Icons Row -->
+        <div class="social-grid">
+          <!-- Google SVG -->
+          <a href="#" class="social-item google" title="Google">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M12.24 10.285V13.4h6.887c-.275 1.565-1.88 4.604-6.887 4.604-4.33 0-7.866-3.577-7.866-8s3.536-8 7.866-8c2.46 0 4.105 1.025 5.047 1.926l2.427-2.334C17.955 2.192 15.34 1 12.24 1 6.033 1 1 6.033 1 12.24s5.033 11.24 11.24 11.24c6.478 0 10.793-4.537 10.793-10.986 0-.743-.08-1.313-.178-1.709H12.24z"/>
+            </svg>
+          </a>
+          
+          <!-- Facebook SVG -->
+          <a href="#" class="social-item facebook" title="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/>
+            </svg>
+          </a>
+          
+          <!-- X (Twitter) SVG -->
+          <a href="#" class="social-item x-twitter" title="X (Twitter)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+          
+          <!-- Instagram SVG -->
+          <a href="#" class="social-item instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></rect>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          
+          <!-- YouTube SVG -->
+          <a href="#" class="social-item youtube" title="YouTube">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </a>
+        </div>
+      </form>
+
+      <!-- Footer Context Switching Links -->
+      <div class="auth-footer">
+        <p>មិនទាន់មានគណនីមែនទេ? <a href="sign-up-page.html">ចុះឈ្មោះ</a></p>
+        <a href="index.html" class="back-home"><i class="fa-solid fa-arrow-left"></i> ត្រឡប់ទៅទំព័រដើមវិញ</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

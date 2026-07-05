@@ -1,0 +1,398 @@
+.detail-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+/* Gallery Controls */
+.gallery-showcase #main-car-view {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.thumbnail-row {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.thumbnail-row .thumb {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.3s, border-color 0.3s;
+  border: 2px solid transparent;
+}
+
+.thumbnail-row .thumb.active,
+.thumbnail-row .thumb:hover {
+  opacity: 1;
+  border-color: #2b6cb0;
+}
+
+/* Base Structural Sections */
+.specs-block, .description-block, .location-block, .faq-block, .reviews-block {
+  margin-top: 30px;
+}
+
+.specs-block h2, .description-block h2, .location-block h2, .faq-block h2, .reviews-block h2 {
+  color: #1A365D;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-divider {
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+  margin: 40px 0;
+}
+
+/* Specifications Matrix */
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.spec-card {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.spec-card i {
+  color: #2b6cb0;
+  font-size: 1.2rem;
+}
+
+.description-block p {
+  color: #4a5568;
+  line-height: 1.8;
+}
+
+/* NEW CONTENT 1: Location Block Styles */
+.location-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.map-mock {
+  background: #edf2f7;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #718096;
+  gap: 10px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.map-mock i {
+  font-size: 3rem;
+  color: #2b6cb0;
+}
+
+.location-details {
+  padding: 20px;
+}
+
+.location-details h4 {
+  color: #2d3748;
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.location-details p {
+  font-size: 0.95rem;
+  color: #718096;
+  margin-bottom: 15px;
+}
+
+.location-details ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.location-details li {
+  font-size: 0.9rem;
+  color: #4a5568;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.location-details li i {
+  color: #2b6cb0;
+}
+
+/* NEW CONTENT 2: Terms Accordion System */
+.accordion-item {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.accordion-header {
+  width: 100%;
+  background: #fff;
+  padding: 18px 20px;
+  text-align: left;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2d3748;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.accordion-header:hover {
+  background: #f7fafc;
+}
+
+.accordion-header i {
+  transition: transform 0.3s;
+  color: #718096;
+}
+
+.accordion-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s cubic-bezier(0, 1, 0, 1);
+  background: #f8fafc;
+}
+
+.accordion-body p {
+  padding: 20px;
+  color: #4a5568;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.accordion-item.active .accordion-header i {
+  transform: rotate(180deg);
+  color: #2b6cb0;
+}
+
+.accordion-item.active .accordion-body {
+  max-height: 1000px;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* NEW CONTENT 3: Customer Feedback Review Elements */
+.review-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.review-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.reviewer-meta {
+  flex-grow: 1;
+}
+
+.reviewer-meta h4 {
+  color: #2d3748;
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.stars {
+  color: #f6ad55;
+  font-size: 0.85rem;
+}
+
+.review-date {
+  font-size: 0.85rem;
+  color: #a0aec0;
+}
+
+.review-text {
+  font-size: 0.95rem;
+  color: #4a5568;
+  line-height: 1.6;
+}
+
+/* Pricing Card Container Engine Component */
+.pricing-card {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  padding: 30px;
+  position: sticky;
+  top: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+.price-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #edf2f7;
+  padding-bottom: 15px;
+}
+
+.base-rate {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2b6cb0;
+}
+
+.base-rate small {
+  font-size: 1rem;
+  color: #718096;
+}
+
+.rating {
+  font-size: 0.95rem;
+  color: #f6ad55;
+}
+
+.booking-engine-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.form-group input {
+  padding: 12px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #2b6cb0;
+}
+
+.addons-section h3 {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  color: #2d3748;
+}
+
+.addon-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.invoice-summary {
+  background: #f7fafc;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px dashed #cbd5e0;
+}
+
+.invoice-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.total-accent {
+  color: #2b6cb0;
+  font-size: 1.2rem;
+}
+
+.submit-booking-btn {
+  width: 100%;
+  background: #2b6cb0;
+  color: #ffffff;
+  border: none;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submit-booking-btn:hover {
+  background: #1A365D;
+}
+
+/* Responsive Media Breakdown Adjustments */
+@media (max-width: 992px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+  .pricing-card {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-showcase #main-car-view {
+    height: 280px;
+  }
+  .location-card {
+    grid-template-columns: 1fr;
+  }
+  .thumbnail-row .thumb {
+    width: 80px;
+    height: 55px;
+  }
+}

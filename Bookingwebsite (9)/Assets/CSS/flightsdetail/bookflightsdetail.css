@@ -1,0 +1,484 @@
+/* ==========================================================
+   BOOKING DETAILS & CHECKOUT LAYOUT
+   ========================================================== */
+
+.booking-container {
+  max-width: 1200px;
+  margin: 40px auto 80px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 7fr 4fr;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.booking-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  margin-bottom: 25px;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  color: #1a365d;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.grid-2-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Airlines Option Config */
+.airline-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.airline-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.airline-item:hover, .airline-item:has(input:checked) {
+  border-color: #2b6cb0;
+  background-color: #f7fafc;
+}
+
+.airline-details {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-weight: 600;
+}
+
+.airline-name {
+  color: #2d3748;
+}
+
+.airline-price {
+  color: #2b6cb0;
+  font-size: 1.1rem;
+}
+
+/* Conditions Elements */
+.conditions-list {
+  list-style: none;
+  padding: 0;
+}
+
+.conditions-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.text-blue { color: #2b6cb0; }
+.text-orange { color: #dd6b20; }
+.text-red { color: #e53e3e; }
+
+/* Payment Methods Choices */
+.payment-methods {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.payment-radio input {
+  display: none;
+}
+
+.payment-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  border: 2px solid #edf2f7;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  font-weight: 600;
+  color: #4a5568;
+  transition: all 0.3s;
+}
+
+.payment-radio input:checked + .payment-box {
+  border-color: #2b6cb0;
+  color: #2b6cb0;
+  background: #ebf8ff;
+}
+
+/* Right Sticky Summary Window */
+.booking-right-summary {
+  position: sticky;
+  top: 90px;
+}
+
+.summary-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-top: 5px solid #2b6cb0;
+}
+
+.summary-card h3 {
+  color: #1a365d;
+  margin-bottom: 15px;
+}
+
+.summary-route {
+  margin: 15px 0;
+}
+
+.summary-route p {
+  font-size: 0.85rem;
+  color: #718096;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+.total-row {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #1a365d;
+  margin-top: 15px;
+}
+
+.checkout-btn {
+  width: 100%;
+  background: #2b6cb0;
+  color: white;
+  border: none;
+  padding: 15px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #1a365d;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #edf2f7;
+  margin: 15px 0;
+}
+
+/* Responsive Structural Modifications */
+@media (max-width: 992px) {
+  .booking-container {
+    grid-template-columns: 1fr;
+  }
+  .booking-right-summary {
+    position: relative;
+    top: 0;
+  }
+}
+
+@media (max-width: 580px) {
+  .grid-2-col, .payment-methods {
+    grid-template-columns: 1fr;
+  }
+}
+/* ==========================================================
+   BOOKING DETAILS & CHECKOUT LAYOUT
+   ========================================================== */
+
+.booking-container {
+  max-width: 1200px;
+  margin: 40px auto 80px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 7fr 4fr;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.booking-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  margin-bottom: 25px;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  color: #1a365d;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.grid-2-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Airlines Option Config */
+.airline-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.airline-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.airline-item:hover {
+  border-color: #2b6cb0;
+  background-color: #f7fafc;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  grid-column: span 2;
+}
+
+.flight-form .input-box:nth-child(1),
+.flight-form .input-box:nth-child(2) {
+  grid-column: span 3;
+}
+
+.input-box label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #718096;
+}
+
+.input-box input, .input-box select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  background-color: #fff;
+  transition: border-color 0.3s;
+  height: 46px;
+}
+
+.input-box input:focus, .input-box select:focus {
+  border-color: #2b6cb0;
+}
+
+/* Highlight box when active radio is inside it */
+.airline-item:has(input:checked) {
+  border-color: #2b6cb0;
+  background-color: #ebf8ff;
+}
+
+.airline-details {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-weight: 600;
+}
+
+.airline-name {
+  color: #2d3748;
+}
+
+.airline-price {
+  color: #2b6cb0;
+  font-size: 1.1rem;
+}
+
+/* Conditions Elements */
+.conditions-list {
+  list-style: none;
+  padding: 0;
+}
+
+.conditions-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.text-blue { color: #2b6cb0; }
+.text-orange { color: #dd6b20; }
+.text-red { color: #e53e3e; }
+
+/* Payment Methods Choices */
+.payment-methods {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.payment-radio input {
+  display: none;
+}
+
+.payment-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  border: 2px solid #edf2f7;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  font-weight: 600;
+  color: #4a5568;
+  transition: all 0.3s;
+}
+
+.payment-radio input:checked + .payment-box {
+  border-color: #2b6cb0;
+  color: #2b6cb0;
+  background: #ebf8ff;
+}
+
+/* Right Sticky Summary Window */
+.booking-right-summary {
+  position: sticky;
+  top: 90px;
+}
+
+.summary-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-top: 5px solid #2b6cb0;
+}
+
+.summary-card h3 {
+  color: #1a365d;
+  margin-bottom: 15px;
+}
+
+.summary-route {
+  margin: 15px 0;
+}
+
+.summary-route p {
+  font-size: 0.85rem;
+  color: #718096;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+.total-row {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #1a365d;
+  margin-top: 15px;
+}
+
+.checkout-btn {
+  width: 100%;
+  background: #2b6cb0;
+  color: white;
+  border: none;
+  padding: 15px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #1a365d;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #edf2f7;
+  margin: 15px 0;
+}
+
+/* ==========================================================
+   STRICT 768px MOBILE RESPONSIVE MEDIA QUERIES
+   ========================================================== */
+@media (max-width: 768px) {
+  .booking-container {
+    grid-template-columns: 1fr; /* Stacks layout to single column */
+    margin: 20px auto 40px auto;
+    gap: 20px;
+  }
+
+  .booking-right-summary {
+    position: relative; /* Disables sticky layout configuration on mobile */
+    top: 0;
+    width: 100%;
+  }
+
+  .grid-2-col {
+    grid-template-columns: 1fr; /* Splitting inputs stacked on top of each other */
+    gap: 15px;
+  }
+
+  .payment-methods {
+    grid-template-columns: 1fr; /* Stack cash/card vertical options */
+    gap: 12px;
+  }
+
+  .booking-card {
+    padding: 18px; /* Slightly tighter styling borders for mobile compatibility */
+  }
+
+  .card-title {
+    font-size: 1.15rem;
+  }
+
+  .airline-details {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ទូទាត់ប្រាក់កម្មវិធីកម្សាន្ត - Travelite</title>
+
+  <!-- Linking Global Stylesheets verbatim -->
+
+  <link rel="stylesheet" href="./Assets/CSS/attractiondetail/attractionpayment.css">
+    <link rel="stylesheet" href="./Assets/CSS/globalstyle.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+<header class="navbar">
+  
+  <!-- REPLACED: This single label serves as both the container and the trigger -->
+  <label for="menu-toggle" class="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </label>
+
+  <!-- 1. BRAND LOGO SECTION -->
+  <a href="homepage3.html">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="BookEase Logo" class="logo">
+  </a>
+
+  <!-- 2. SITE NAVIGATION LINKS SECTION -->
+  <nav>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle"> 
+    <div class="nav-links">
+      <a href="homepage3.html">ទំព័រដើម</a>
+      <a href="flight.html">ជើងហោះហើរ</a>
+      <a href="hotel.html">សណ្ឋាគារ</a>
+      <a href="train.html">រថភ្លើង</a>
+      <a href="car.html">រថយន្ត</a>
+      <a href="attraction.html" class="active-tab">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </div>
+  </nav>
+
+  <!-- 3. USER UTILITY BADGE -->
+  <a class="small-profile" href="profile3.html">
+    <div class="profile">
+      <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+      <span>គណនី</span>
+    </div>
+  </a>
+
+</header>
+
+  <!-- CHECKOUT BILLING FORMS GRID -->
+  <main class="checkout-container">
+    <div class="checkout-layout">
+      
+      <div class="form-panel">
+        <h2>បំពេញព័ត៌មានលម្អិត និងការទូទាត់</h2>
+        
+        <form id="attraction-pay-form">
+          <div class="form-section">
+            <h3><i class="fa-solid fa-address-card"></i> ព័ត៌មានអ្នកកក់ចម្បង</h3>
+            <div class="field-twin">
+              <div class="field-box">
+                <label>នាមខ្លួន</label>
+                <input type="text" required placeholder="ឧ. សុវណ្ណ">
+              </div>
+              <div class="field-box">
+                <label>នាមត្រកូល</label>
+                <input type="text" required placeholder="ឧ. ហេង">
+              </div>
+            </div>
+            <div class="field-box">
+              <label>អាសយដ្ឋានអ៊ីមែល</label>
+              <input type="email" required placeholder="example@mail.com">
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3><i class="fa-solid fa-wallet"></i> ជ្រើសរើសវិធីសាស្ត្រទូទាត់</h3>
+            <div class="method-selector">
+              <div class="opt-card active" data-target="aba">
+                <i class="fa-solid fa-qrcode"></i>
+                <span>ABA KHQR</span>
+              </div>
+              <div class="opt-card" data-target="card">
+                <i class="fa-regular fa-credit-card"></i>
+                <span>កាតឥណទាន</span>
+              </div>
+            </div>
+
+            <div id="aba-pane" class="panel-box text-center">
+              <p>សូមរក្សាទុក ឬស្កែនកូដ KHQR ខាងក្រោមដើម្បីផ្ទេរប្រាក់ឆ្លងធនាគារ</p>
+              <img class="qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=TraveliteAttractionPayment" alt="KHQR Code">
+            </div>
+
+            <div id="card-pane" class="panel-box" style="display: none;">
+              <div class="field-box">
+                <label>ឈ្មោះម្ចាស់កាត</label>
+                <input type="text" placeholder="HENG SOVAN">
+              </div>
+              <div class="field-box">
+                <label>លេខកាតឥណទាន</label>
+                <input type="text" placeholder="4000 1234 5678 9010">
+              </div>
+              <div class="field-twin">
+                <div class="field-box">
+                  <label>ថ្ងៃផុតកំណត់</label>
+                  <input type="text" placeholder="MM/YY">
+                </div>
+                <div class="field-box">
+                  <label>CVV</label>
+                  <input type="password" placeholder="***">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-pay-btn">យល់ព្រម និងទូទាត់ប្រាក់</button>
+        </form>
+      </div>
+
+      <!-- Invoice Breakdown Card Summary Display -->
+      <div class="summary-panel">
+        <div class="receipt-card">
+          <h3>សេចក្តីសង្ខេបវិក្កយបត្រ</h3>
+          <div class="tour-badge">
+            <img src="https://i.pinimg.com/1200x/6c/56/cf/6c56cfe52412aab75035199bbb52180c.jpg" alt="Tour Thumbnail">
+            <div>
+              <h4>កញ្ចប់ទស្សនាថ្ងៃរះនៅអង្គរវត្ត</h4>
+              <p class="meta-txt">មគ្គុទ្ទេសក៍ និងសេវាដឹកជញ្ជូនរួមបញ្ចូល</p>
+            </div>
+          </div>
+
+          <div class="invoice-breakdown">
+            <div class="invoice-row"><span>ចំនួនសំបុត្រកក់:</span> <span id="summary-qty">1</span> សំបុត្រ</div>
+            <div class="invoice-row"><span>ពន្ធសេវាកម្ម និងកម្រៃ (10%):</span> <span id="summary-tax">$4.50</span></div>
+            <hr class="summary-line">
+            <div class="invoice-row total-row"><span>ទឹកប្រាក់សរុបចុងក្រោយ:</span> <span id="summary-grand">$49.50</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- SUCCESS GATEWAY POPUP DIALOG -->
+  <div id="payment-success-modal" class="modal-wrapper">
+    <div class="modal-inner">
+      <i class="fa-solid fa-circle-check confirmation-icon"></i>
+      <h2>ការបញ្ជាទិញបានជោគជ័យ!</h2>
+      <p>សំបុត្រឌីជីថល និងកូដ QR កក់របស់អ្នកគឺ <strong>#TL-ATT-8891</strong> ត្រូវបានបញ្ជូនទៅកាន់អ៊ីមែលរបស់អ្នករួចរាល់ហើយ។ សូមរីករាយជាមួយដំណើរកម្សាន្តរបស់អ្នក!</p>
+      <button onclick="window.location.href='homepage3.html'" class="home-return-btn">ត្រឡប់ទៅកាន់ទំព័រដើម</button>
+    </div>
+  </div>
+
+    <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="logo">TRAVELITE</h2>
+        <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>តំណភ្ជាប់រហ័ស</h3>
+        <ul>
+          <li><a href="#">ទំព័រដើម</a></li>
+          <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+          <li><a href="#">ការកក់ទុក</a></li>
+          <li><a href="#">ការផ្តល់ជូនពិសេស</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ផ្នែកគាំទ្រ</h3>
+        <ul>
+          <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+          <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+          <li><a href="#">លក្ខខណ្ឌផ្សេងៗ</a></li>
+          <li><a href="#">គោលការណ៍ឯកជនភាព</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ទាក់ទងមកយើង</h3>
+        <p>អ៊ីមែល៖ support@travelite.com</p>
+        <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+        <div class="social-icons">
+          <a href="#">ហ្វេសប៊ុក (Facebook)</a>
+          <a href="#">អ៊ិនស្តាក្រាម (Instagram)</a>
+          <a href="#">ធ្វីតធ័រ (Twitter)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </div>
+  </footer>
+
+  <script>
+    const tickets = sessionStorage.getItem('attractionTickets') || 1;
+    const baseTotal = parseFloat(sessionStorage.getItem('attractionTotal') || 45.00);
+    
+    const vatCalculated = baseTotal * 0.10;
+    const netPayable = baseTotal + vatCalculated;
+
+    document.getElementById('summary-qty').innerText = tickets;
+    document.getElementById('summary-tax').innerText = '$' + vatCalculated.toFixed(2);
+    document.getElementById('summary-grand').innerText = '$' + netPayable.toFixed(2);
+
+    const options = document.querySelectorAll('.opt-card');
+    const abaPane = document.getElementById('aba-pane');
+    const cardPane = document.getElementById('card-pane');
+
+    options.forEach(opt => {
+      opt.addEventListener('click', function() {
+        options.forEach(o => o.classList.remove('active'));
+        this.classList.add('active');
+        
+        if (this.getAttribute('data-target') === 'aba') {
+          abaPane.style.display = 'block';
+          cardPane.style.display = 'none';
+        } else {
+          abaPane.style.display = 'none';
+          cardPane.style.display = 'block';
+        }
+      });
+    });
+
+    document.getElementById('attraction-pay-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('payment-success-modal').classList.add('revealed');
+      sessionStorage.clear();
+    });
+  </script>
+</body>
+</html>

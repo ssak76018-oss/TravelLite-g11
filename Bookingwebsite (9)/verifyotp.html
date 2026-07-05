@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ផ្ទៀងផ្ទាត់ OTP - គេហទំព័រដើរកម្សាន្ត</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="./Assets/CSS/logindetails/verifyotp.css"/>
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-overlay"></div>
+    
+    <div class="auth-card">
+      <div class="auth-header">
+        <h2>ផ្ទៀងផ្ទាត់លេខកូដ OTP</h2>
+        <p>យើងបានផ្ញើលេខកូដ 6 ខ្ទង់ទៅកាន់អ៊ីមែលរបស់អ្នក។ សូមបញ្ចូលលេខកូដនោះខាងក្រោម។</p>
+      </div>
+
+<!-- Form sends the user directly to your resetpassword.html file -->
+<form class="auth-form" action="resetpassword.html" method="GET">
+  
+  <div class="otp-container">
+    <input type="text" maxlength="1" class="otp-box" required oninput="moveNext(this, 1)">
+    <input type="text" maxlength="1" class="otp-box" required oninput="moveNext(this, 2)">
+    <input type="text" maxlength="1" class="otp-box" required oninput="moveNext(this, 3)">
+    <input type="text" maxlength="1" class="otp-box" required oninput="moveNext(this, 4)">
+    <input type="text" maxlength="1" class="otp-box" required oninput="moveNext(this, 5)">
+    <input type="text" maxlength="1" class="otp-box" required oninput="moveNext(this, 6)">
+  </div>
+
+  <button type="submit" class="auth-btn">ផ្ទៀងផ្ទាត់ និងបន្ត</button>
+</form>
+
+      <div class="auth-footer">
+        <p>មិនបានទទួលលេខកូដមែនទេ? <a href="#" id="resend-link">ផ្ញើម្តងទៀត (59s)</a></p>
+        <a href="forget-password-page.html" class="back-home"><i class="fa-solid fa-arrow-left"></i> ប្តូរអ៊ីមែលឡើងវិញ</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Smooth JavaScript logic to jump automatically between the 6 OTP input boxes -->
+  <script>
+    const inputs = document.querySelectorAll('.otp-box');
+    
+    function moveNext(current, index) {
+      // Filter non-numeric inputs instantly
+      current.value = current.value.replace(/[^0-9]/g, '');
+      
+      if (current.value.length === 1 && index < inputs.length) {
+        inputs[index].focus();
+      }
+    }
+
+    // Add backspace navigation for extreme usability
+    inputs.forEach((input, index) => {
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Backspace' && input.value.length === 0 && index > 0) {
+          inputs[index - 1].focus();
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

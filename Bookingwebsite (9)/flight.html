@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ការកក់ជើងហោះហើរ - BookEase</title>
+
+  <link rel="stylesheet" href="./Assets/CSS/flightsdetail/flight.css">
+  <link rel="stylesheet" href="./Assets/CSS/globalheader.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="./Assets/JS/flight.js"></script>
+</head>
+
+<body>
+
+<div class="global-header-wrap">
+  <header class="navbar">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="Travelite Logo" class="logo">
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" hidden>
+
+    <div class="navbar-right-group" style="display: flex; align-items: center; gap: 15px;">
+      
+      <a class="small-profile2" href="profile3.html">
+        <div class="profile">
+          <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+          <span>គណនី</span>
+        </div>
+      </a>
+
+      <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+    </div>
+
+    <nav class="nav-links">
+      <a href="homepage3.html">ទំព័រដើម</a>
+      <a href="flight.html" class="active-tab">ជើងហោះហើរ</a>
+      <a href="hotel.html">សណ្ឋាគារ</a>
+      <a href="train.html">រថភ្លើង</a>
+      <a href="car.html">រថយន្ត</a>
+      <a href="attraction.html">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </nav>
+
+    <a class="small-profile" href="profile3.html">
+      <div class="profile">
+        <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+        <span>ប្រវត្តិរូប</span>
+      </div>
+    </a>
+  </header>
+</div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+      <h1>កក់ជើងហោះហើរបន្ទាប់របស់អ្នក</h1>
+      <p>ស្វែងរកការផ្តល់ជូនតម្លៃសំបុត្រយន្តហោះល្អបំផុតទូទាំងពិភពលោក ប្រកបដោយភាពងាយស្រួល រហ័សទាន់ចិត្ត និងតម្លៃសមរម្យ។</p>
+    </div>
+  </section>
+
+  <!-- SEARCH SECTION -->
+  <section class="search-section">
+    <div class="search-box" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="800">
+
+      <div class="trip-type">
+        <button class="active">ទៅ-មក</button>
+        <button>ជើងម្ខាង</button>
+        <button>ច្រើនទីក្រុង</button>
+      </div>
+
+      <div class="flight-form">
+        <div class="input-box">
+          <label>មកពី (ចាកចេញ)</label>
+          <input type="text" placeholder="ភ្នំពេញ">
+        </div>
+
+        <div class="input-box">
+          <label>ទៅកាន់ (ទៅដល់)</label>
+          <input type="text" placeholder="តូក្យូ">
+        </div>
+
+        <div class="input-box">
+          <label>ថ្ងៃចាកចេញ</label>
+          <input type="date">
+        </div>
+
+        <div class="input-box">
+          <label>ថ្ងៃត្រឡប់មកវិញ</label>
+          <input type="date">
+        </div>
+
+        <div class="input-box">
+          <label>ចំនួនអ្នកដំណើរ</label>
+          <select>
+            <option>មនុស្សពេញវ័យ ១ នាក់</option>
+            <option>មនុស្សពេញវ័យ ២ នាក់</option>
+            <option>លក្ខណៈគ្រួសារ</option>
+          </select>
+        </div>
+
+        <button class="search-btn">
+          ស្វែងរកជើងហោះហើរ
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FLIGHTS GRID -->
+  <section class="flights-section">
+    <div class="section-title" data-aos="fade-right">
+      <h2>ជើងហោះហើរពេញនិយម</h2>
+      <a href="#">មើលទាំងអស់</a>
+    </div>
+
+    <div class="flights-grid">
+      <!-- Flight 1 -->
+      <div class="flight-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="flight-image">
+          <img src="https://media.cntraveller.com/photos/6343df288d5d266e2e66f082/16:9/w_2560%2Cc_limit/tokyoGettyImages-1031467664.jpeg" alt="Tokyo Flight">
+        </div>
+        <div class="flight-info">
+          <div class="top-row">
+            <h3>ភ្នំពេញ → តូក្យូ</h3>
+            <span>$420</span>
+          </div>
+          <p>ជើងហោះហើរត្រង់ ប្រកបដោយផាសុកភាពខ្ពស់ និងសេវាកម្មទំនើបៗ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-plane"></i> 6ម៉ោង 30នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <a href="bookingflightsdetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Flight 2 -->
+      <div class="flight-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="flight-image">
+          <img src="https://thelovelyescapist.com/wp-content/uploads/2024/12/eiffel-tower-paris-france-EIFFEL0217-6ccc3553e98946f18c893018d5b42bde.jpg" alt="Paris Flight">
+        </div>
+        <div class="flight-info">
+          <div class="top-row">
+            <h3>ភ្នំពេញ → ប៉ារីស</h3>
+            <span>$680</span>
+          </div>
+          <p>ជើងហោះហើរអន្តរជាតិលំដាប់ប្រណិត រួមបញ្ចូលទាំងអាហារ និងកម្មវិធីកម្សាន្ត។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-plane"></i> 12ម៉ោង 15នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <a href="bookingflightsdetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Flight 3 -->
+      <div class="flight-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="flight-image">
+          <img src="https://www.grayline.com/wp-content/uploads/2025/12/shutterstock_151616084-scaled.jpg" alt="Dubai Flight">
+        </div>
+        <div class="flight-info">
+          <div class="top-row">
+            <h3>សិង្ហបុរី → ឌូបៃ</h3>
+            <span>$530</span>
+          </div>
+          <p>ទទួលយកបទពិសោធន៍ធ្វើដំណើរដ៏រលូន ជាមួយសេវាកម្មក្រុមហ៊ុនអាកាសចរណ៍កម្រិតខ្ពស់។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-plane"></i> 8ម៉ោង 20នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 5.0</span>
+          </div>
+          <a href="bookingflightsdetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Flight 4 (Bangkok) -->
+      <div class="flight-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="flight-image">
+          <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?q=80&w=1200&auto=format&fit=crop" alt="Bangkok Flight">
+        </div>
+        <div class="flight-info">
+          <div class="top-row">
+            <h3>ភ្នំពេញ → កូឡាឡាំពួរ</h3>
+            <span>$120</span>
+          </div>
+          <p>ការធ្វើដំណើរដ៏រហ័សទាន់ចិត្តទៅកាន់ទីក្រុងទិញទំនិញ និងអាហារផ្លូវដើរដ៏ល្បីល្បាញ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-plane"></i> 1ម៉ោង 10នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.7</span>
+          </div>
+          <a href="bookingflightsdetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Flight 5 (Seoul) -->
+      <div class="flight-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="flight-image">
+          <img src="https://i.pinimg.com/1200x/02/f3/21/02f32158165f5fa5224aeafbba9b56fc.jpg" alt="Seoul Flight">
+        </div>
+        <div class="flight-info">
+          <div class="top-row">
+            <h3>ភ្នំពេញ → សេអ៊ូល</h3>
+            <span>$390</span>
+          </div>
+          <p>បទពិសោធន៍ហោះហើរដ៏អស្ចារ្យទៅកាន់បេះដូងនៃវប្បធម៌ K-Pop និងបច្ចេកវិទ្យាទំនើប។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-plane"></i> 5ម៉ោង 45នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <a href="bookingflightsdetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Flight 6 (Sydney) -->
+      <div class="flight-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="flight-image">
+          <img src="https://i.pinimg.com/1200x/da/4b/6a/da4b6a0eb6bab2294bfbce1fe0d964d9.jpg" alt="Sydney Flight">
+        </div>
+        <div class="flight-info">
+          <div class="top-row">
+            <h3>សិង្ហបុរី → ស៊ីដនី</h3>
+            <span>$580</span>
+          </div>
+          <p>ទស្សនាទីក្រុងមាត់សមុទ្រដ៏ស្រស់ស្អាត និងស្ថាបត្យកម្មល្បីៗលំដាប់ពិភពលោក។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-plane"></i> 7ម៉ោង 50នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <a href="bookingflightsdetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Flight 4 (Bangkok) -->
+      <div class="flight-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="flight-image">
+          <img src="https://i.pinimg.com/1200x/ef/69/c5/ef69c56e319d6db337527303f3501ee1.jpg" alt="Bangkok Flight">
+        </div>
+        <div class="flight-info">
+          <div class="top-row">
+            <h3>ភ្នំពេញ → វៀតណាម</h3>
+            <span>$120</span>
+          </div>
+          <p>ការធ្វើដំណើរដ៏រហ័សទាន់ចិត្តទៅកាន់ទីក្រុងទិញទំនិញ និងអាហារផ្លូវដើរដ៏ល្បីល្បាញ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-plane"></i> 1ម៉ោង 10នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.7</span>
+          </div>
+          <a href="bookingflightsdetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Flight 5 (Seoul) -->
+      <div class="flight-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="flight-image">
+          <img src="https://i.pinimg.com/736x/4d/49/2d/4d492dcb340cae11a8d6040efe147562.jpg" alt="Seoul Flight">
+        </div>
+        <div class="flight-info">
+          <div class="top-row">
+            <h3>ភ្នំពេញ → ​​អូសាកា</h3>
+            <span>$390</span>
+          </div>
+          <p>បទពិសោធន៍ហោះហើរដ៏អស្ចារ្យទៅកាន់បេះដូងនៃវប្បធម៌ K-Pop និងបច្ចេកវិទ្យាទំនើប។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-plane"></i> 5ម៉ោង 45នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <a href="bookingflightsdetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <!-- Flight 6 (Sydney) -->
+      <div class="flight-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="flight-image">
+          <img src="https://i.pinimg.com/1200x/ac/59/83/ac5983817b8ef846f88c9c858d6f7eaa.jpg" alt="Sydney Flight">
+        </div>
+        <div class="flight-info">
+          <div class="top-row">
+            <h3>សិង្ហបុរី → ប៉េកាំង</h3>
+            <span>$580</span>
+          </div>
+          <p>ទស្សនាទីក្រុងមាត់សមុទ្រដ៏ស្រស់ស្អាត និងស្ថាបត្យកម្មល្បីៗលំដាប់ពិភពលោក។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-plane"></i> 7ម៉ោង 50នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <a href="bookingflightsdetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="logo">TRAVELITE</h2>
+        <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>តំណភ្ជាប់រហ័ស</h3>
+        <ul>
+          <li><a href="#">ទំព័រដើម</a></li>
+          <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+          <li><a href="#">ការកក់ទុក</a></li>
+          <li><a href="#">ការផ្តល់ជូនពិសេស</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ផ្នែកគាំទ្រ</h3>
+        <ul>
+          <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+          <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+          <li><a href="#">លក្ខខណ្ឌផ្សេងៗ</a></li>
+          <li><a href="#">គោលការណ៍ឯកជនភាព</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ទាក់ទងមកយើង</h3>
+        <p>អ៊ីមែល៖ support@travelite.com</p>
+        <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+        <div class="social-icons">
+          <a href="#">ហ្វេសប៊ុក (Facebook)</a>
+          <a href="#">អ៊ិនស្តាក្រាម (Instagram)</a>
+          <a href="#">ធ្វីតធ័រ (Twitter)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </div>
+  </footer>
+
+  <script>
+    AOS.init({
+      once: true
+    });
+  </script>
+</body>
+</html>

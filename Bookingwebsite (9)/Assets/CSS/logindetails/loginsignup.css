@@ -1,0 +1,320 @@
+/* ==========================================================
+   GLOBAL RESET & FONTS FOR KHMER TEXT
+   ========================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html, input, button, p, span, a, h2 {
+  font-family: 'Kantumruy Pro', sans-serif;
+}
+
+/* Ensure Font Awesome handles standard icons smoothly alongside custom webfonts */
+.fa-solid, .fa-regular, .fa-brands {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important; 
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* ==========================================================
+   AUTHENTICATION CANVAS LAYOUT
+   ========================================================== */
+.auth-container {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  /* High-end twilight ambient color palette gradient backdrop */
+  background-image: linear-gradient(135deg, #1e3c72 0%, #2a5298 30%, #7f00ff 70%, #ff007f 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+.auth-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(20, 42, 69, 0.65), rgba(0, 0, 0, 0.8));
+  z-index: 1;
+}
+
+/* Modern clean card interface container layout */
+.auth-card {
+  position: relative;
+  z-index: 2;
+  background: #ffffff;
+  width: 100%;
+  max-width: 440px;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.auth-header h2 {
+  font-size: 1.85rem;
+  color: #1a365d; 
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.auth-header p {
+  color: #718096;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* ==========================================================
+   INPUT ARCHITECTURE & UTILITIES
+   ========================================================== */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-link {
+  font-size: 0.85rem;
+  color: #1e75ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-wrapper i {
+  position: absolute;
+  left: 14px;
+  color: #a0aec0;
+  font-size: 1rem;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 12px 12px 12px 42px;
+  border: 1px solid #cbd5e0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.25s ease;
+  color: #333;
+}
+
+.input-wrapper input:focus {
+  border-color: #1e75ff;
+  box-shadow: 0 0 0 3px rgba(30, 117, 255, 0.15);
+}
+
+/* Custom Checkbox Alignment */
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+
+.remember-me input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #1e75ff;
+}
+
+.remember-me label {
+  font-size: 0.9rem;
+  color: #4a5568;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Primary Form Action Button Style */
+.auth-btn {
+  background: #1e75ff; 
+  color: #ffffff;
+  border: none;
+  padding: 13px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  width: 100%;
+}
+
+.auth-btn:hover {
+  background: #005ae6;
+}
+
+.auth-btn:active {
+  transform: scale(0.98);
+}
+
+/* ==========================================================
+   SOCIAL LOGINS PANEL UTILITIES 
+   ========================================================== */
+.social-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 10px 0;
+  color: #a0aec0;
+  font-size: 0.85rem;
+}
+
+.social-divider::before,
+.social-divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.social-divider:not(:empty)::before {
+  margin-right: .75em;
+}
+
+.social-divider:not(:empty)::after {
+  margin-left: .75em;
+}
+
+.social-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  color: #4a5568 !important;
+  font-size: 1.15rem;
+  text-decoration: none !important;
+  transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.social-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Individual Brand Color Overrides */
+.social-item.google:hover {
+  background-color: #fef2f2;
+  border-color: #fee2e2;
+  color: #ea4335 !important;
+}
+
+.social-item.facebook:hover {
+  background-color: #eff6ff;
+  border-color: #dbeafe;
+  color: #1877f2 !important;
+}
+
+.social-item.x-twitter:hover {
+  background-color: #f7fafc;
+  border-color: #e2e8f0;
+  color: #000000 !important;
+}
+
+.social-item.instagram:hover {
+  background-color: #fdf2f8;
+  border-color: #fce7f3;
+  color: #e1306c !important;
+}
+
+.social-item.youtube:hover {
+  background-color: #fff5f5;
+  border-color: #ffe4e6;
+  color: #ff0000 !important;
+}
+
+/* ==========================================================
+   FOOTER ROUTING links
+   ========================================================== */
+.auth-footer {
+  text-align: center;
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.auth-footer a {
+  color: #1e75ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+.back-home {
+  font-size: 0.85rem !important;
+  color: #718096 !important;
+  font-weight: 500 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.back-home:hover {
+  color: #1a365d !important;
+  text-decoration: none !important;
+}
+
+/* Mobile Responsive Optimization Styles */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 30px 20px;
+  }
+  .social-grid {
+    gap: 10px;
+  }
+}

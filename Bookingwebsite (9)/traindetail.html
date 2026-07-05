@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ព័ត៌មានលម្អិតជើងរថភ្លើង - BookEase</title>
+
+  <link rel="stylesheet" href="./Assets/CSS/traindetail/traindetail.css">
+  <link rel="stylesheet" href="./Assets/CSS/globalstyle.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+
+<header class="navbar">
+  
+  <!-- REPLACED: This single label serves as both the container and the trigger -->
+  <label for="menu-toggle" class="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </label>
+
+  <!-- 1. BRAND LOGO SECTION -->
+  <a href="homepage3.html">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="BookEase Logo" class="logo">
+  </a>
+
+  <!-- 2. SITE NAVIGATION LINKS SECTION -->
+  <nav>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle"> 
+    <div class="nav-links">
+      <a href="homepage3.html">ទំព័រដើម</a>
+      <a href="flight.html">ជើងហោះហើរ</a>
+      <a href="hotel.html">សណ្ឋាគារ</a>
+      <a href="train.html" class="active-tab">រថភ្លើង</a>
+      <a href="car.html">រថយន្ត</a>
+      <a href="attraction.html">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </div>
+  </nav>
+
+  <!-- 3. USER UTILITY BADGE -->
+  <a class="small-profile" href="profile3.html">
+    <div class="profile">
+      <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+      <span>គណនី</span>
+    </div>
+  </a>
+
+</header>
+
+  <main class="booking-container" data-aos="fade-up" data-aos-duration="800">
+    
+    <!-- Left Content Side -->
+    <div class="booking-left">
+      
+      <!-- 1. Media Section -->
+      <div class="booking-card">
+        <div class="gallery-grid">
+          <div class="main-img">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?q=80&w=1200" alt="Royal Railway Train Main View">
+          </div>
+        </div>
+
+        <h1 style="color: #1a365d; margin-top: 15px; font-size: 1.8rem;">ខ្សែរថភ្លើងល្បឿនលឿន - Royal Express</h1>
+        <p style="color: #4a5568; margin: 10px 0;"><i class="fa-solid fa-train text-blue"></i> ភ្នំពេញ ទៅ ព្រះសីហនុ (Phnom Penh to Sihanoukville)</p>
+        
+        <div class="amenities-tags">
+          <span class="tag"><i class="fa-solid fa-wind"></i> ម៉ាស៊ីនត្រជាក់</span>
+          <span class="tag"><i class="fa-solid fa-wifi"></i> វ៉ាយហ្វាយឥតគិតថ្លៃ</span>
+          <span class="tag"><i class="fa-solid fa-plug"></i> រន្ធសាកថ្មគ្រប់កៅអី</span>
+          <span class="tag"><i class="fa-solid fa-chair"></i> កៅអីទម្រេតបាន</span>
+        </div>
+      </div>
+
+      <!-- 2. Date and Time Slot Selector -->
+      <div class="booking-card">
+        <h2 class="card-title"><i class="fa-solid fa-calendar-days"></i> ជ្រើសរើសកាលបរិច្ឆេទ និងម៉ោងធ្វើដំណើរ</h2>
+        <div class="grid-2-col" style="margin-bottom: 20px;">
+          <div class="input-box">
+            <label style="display:block; margin-bottom:8px; font-weight:600; color:#4a5568;">ថ្ងៃចាកចេញ (Departure Date)</label>
+            <input type="date" id="departure-date" value="2026-07-15" style="width:100%; padding:10px; border:1px solid #cbd5e0; border-radius:6px;">
+          </div>
+          <div class="input-box">
+            <label style="display:block; margin-bottom:8px; font-weight:600; color:#4a5568;">ចំនួនអ្នកដំណើរ (Passengers)</label>
+            <select id="passenger-count" style="width:100%; padding:10px; border:1px solid #cbd5e0; border-radius:6px; background: white;">
+              <option value="1">1 នាក់</option>
+              <option value="2">2 នាក់</option>
+              <option value="3">3 នាក់</option>
+              <option value="4">4 នាក់</option>
+            </select>
+          </div>
+        </div>
+
+        <label style="display:block; margin-bottom:10px; font-weight:600; color:#4a5568;">ម៉ោងចេញដំណើរដែលមានជម្រើស៖</label>
+        <div class="time-slots-grid">
+          <label class="time-slot-item">
+            <input type="radio" name="time-slot" value="07:00 AM" checked>
+            <div class="time-box">
+              <strong>07:00 ព្រឹក</strong>
+              <span>មកដល់ 11:30 ព្រឹក</span>
+            </div>
+          </label>
+          <label class="time-slot-item">
+            <input type="radio" name="time-slot" value="11:30 AM">
+            <div class="time-box">
+              <strong>11:30 ព្រឹក</strong>
+              <span>មកដល់ 04:00 ល្ងាច</span>
+            </div>
+          </label>
+          <label class="time-slot-item">
+            <input type="radio" name="time-slot" value="03:30 PM">
+            <div class="time-box">
+              <strong>03:30 ល្ងាច</strong>
+              <span>មកដល់ 08:00 យប់</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- 3. Seat Class Option Configuration -->
+      <div class="booking-card">
+        <h2 class="card-title"><i class="fa-solid fa-couch"></i> ជម្រើសប្រភេទកៅអីស្នាក់នៅ</h2>
+        <div class="airline-options">
+          <label class="airline-item">
+            <input type="radio" name="seat-class" value="15" data-name="Premium First Class (ថ្នាក់VIP)" checked>
+            <div class="room-row-layout">
+              <img src="https://images.unsplash.com/photo-1541417904950-b855846fe074?q=80&w=300" alt="Premium VIP Seat" class="room-preview-thumb">
+              <div class="airline-details">
+                <div>
+                  <span class="airline-name">Premium First Class (ថ្នាក់VIP)</span>
+                  <p style="font-size: 0.85rem; color: #718096; font-weight: normal; margin-top: 4px;">កៅអីទូលាយទំនើប | រួមបញ្ចូលអាហារសម្រន់ និងភេសជ្ជៈ</p>
+                </div>
+                <span class="airline-price">$15</span>
+              </div>
+            </div>
+          </label>
+
+          <label class="airline-item">
+            <input type="radio" name="seat-class" value="10" data-name="Standard Economy Class (ថ្នាក់ធម្មតា)">
+            <div class="room-row-layout">
+              <img src="https://i.pinimg.com/1200x/0a/ec/62/0aec62e12e635deb80185dc15fabf770.jpg" alt="Standard Seat" class="room-preview-thumb">
+              <div class="airline-details">
+                <div>
+                  <span class="airline-name">Standard Economy Class (ថ្នាក់ធម្មតា)</span>
+                  <p style="font-size: 0.85rem; color: #718096; font-weight: normal; margin-top: 4px;">កៅអីស្តង់ដារផាសុកភាព | បរិយាកាសត្រជាក់ស្រួល</p>
+                </div>
+                <span class="airline-price">$10</span>
+              </div>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- 4. Passenger Information Form -->
+      <div class="booking-card">
+        <h2 class="card-title"><i class="fa-solid fa-user-pen"></i> ព័ត៌មានអ្នកដំណើរចម្បង</h2>
+        <div class="grid-2-col" style="margin-bottom: 15px;">
+          <div class="input-box">
+            <label style="display:block; margin-bottom:6px; font-size:0.9rem; color:#4a5568;">នាមត្រកូល និងនាមខ្លួន (Full Name)</label>
+            <input type="text" placeholder="ឧ. ចាន់ មុន្នី" style="width:100%; padding:10px; border:1px solid #cbd5e0; border-radius:6px;">
+          </div>
+          <div class="input-box">
+            <label style="display:block; margin-bottom:6px; font-size:0.9rem; color:#4a5568;">លេខទូរស័ព្ទ (Phone Number)</label>
+            <input type="tel" placeholder="ឧ. 096XXXXXXX" style="width:100%; padding:10px; border:1px solid #cbd5e0; border-radius:6px;">
+          </div>
+        </div>
+        <div class="input-box">
+          <label style="display:block; margin-bottom:6px; font-size:0.9rem; color:#4a5568;">អាសយដ្ឋានអ៊ីមែល (Email Address)</label>
+          <input type="email" placeholder="example@mail.com" style="width:100%; padding:10px; border:1px solid #cbd5e0; border-radius:6px;">
+        </div>
+      </div>
+
+      <!-- 5. Conditions and Baggage -->
+      <div class="booking-card">
+        <h2 class="card-title"><i class="fa-solid fa-circle-info"></i> សេវាកម្ម និងលក្ខខណ្ឌធ្វើដំណើរ</h2>
+        <ul class="conditions-list">
+          <li><i class="fa-solid fa-wifi text-blue"></i> វ៉ាយហ្វាយល្បឿនលឿន និងប្រភពអគ្គិសនីសាកថ្មទូរសព្ទ</li>
+          <li><i class="fa-solid fa-briefcase text-blue"></i> អនុញ្ញាតឱ្យយកវ៉ាលីតាមខ្លួនរហូតដល់ ២០គីឡូក្រាម</li>
+          <li><i class="fa-solid fa-clock text-orange"></i> ករណីប្តូរម៉ោងធ្វើដំណើរ ត្រូវធ្វើឡើងមុន ២៤ម៉ោង</li>
+          <li><i class="fa-solid fa-child text-blue"></i> កុមារអាយុក្រោម ៥ ឆ្នាំ ឬកម្ពស់ក្រោម ១ម៉ែត្រ មិនគិតថ្លៃ</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right Sidebar Sticky Summary -->
+    <div class="booking-right-summary">
+      <div class="summary-card">
+        <h3>សង្ខេបការចំណាយ</h3>
+        <hr>
+        <div class="summary-route">
+          <strong id="summary-seat-title">Premium First Class (ថ្នាក់VIP)</strong>
+          <p>ភ្នំពេញ (Phnom Penh) → ព្រះសីហនុ (Sihanoukville)</p>
+          <p style="font-size: 0.85rem; color: #4a5568; margin-top: 5px;" id="summary-time-display">ម៉ោងចេញដំណើរ: 07:00 AM</p>
+          <p style="font-size: 0.85rem; color: #2b6cb0; margin-top: 2px;" id="summary-date-display">កាលបរិច្ឆេទ: 15 កក្កដា 2026</p>
+        </div>
+        
+        <div class="price-row">
+          <span>តម្លៃសំបុត្រមូលដ្ឋាន (<span id="passenger-multiply">1</span> នាក់)</span>
+          <span id="base-price-display">$15.00</span>
+        </div>
+        <div class="price-row">
+          <span>ពន្ធ និងកម្រៃសេវាស្ថានីយ</span>
+          <span>$2.00</span>
+        </div>
+        
+        <hr>
+        <div class="price-row total-row">
+          <span>តម្លៃសរុបរួម (Total)</span>
+          <span id="total-price-display">$17.00</span>
+        </div>
+
+        <button class="checkout-btn" id="confirm-booking-btn">បញ្ជាក់ការកក់ និងបង់ប្រាក់</button>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="logo">TRAVELITE</h2>
+        <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>តំណភ្ជាប់រហ័ស</h3>
+        <ul>
+          <li><a href="#">ទំព័រដើម</a></li>
+          <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+          <li><a href="#">ការកក់ទុក</a></li>
+          <li><a href="#">ការផ្តល់ជូនពិសេស</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ផ្នែកគាំទ្រ</h3>
+        <ul>
+          <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+          <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+          <li><a href="#">លក្ខខណ្ឌផ្សេងៗ</a></li>
+          <li><a href="#">គោលការណ៍ឯកជនភាព</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ទាក់ទងមកយើង</h3>
+        <p>អ៊ីមែល៖ support@travelite.com</p>
+        <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+        <div class="social-icons">
+          <a href="#">ហ្វេសប៊ុក (Facebook)</a>
+          <a href="#">អ៊ិនស្តាក្រាម (Instagram)</a>
+          <a href="#">ធ្វីតធ័រ (Twitter)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true });
+
+    const seatRadios = document.querySelectorAll('input[name="seat-class"]');
+    const timeRadios = document.querySelectorAll('input[name="time-slot"]');
+    const passengerSelect = document.getElementById('passenger-count');
+    const departureInput = document.getElementById('departure-date');
+    
+    const basePriceDisplay = document.getElementById('base-price-display');
+    const totalPriceDisplay = document.getElementById('total-price-display');
+    const seatTitleDisplay = document.getElementById('summary-seat-title');
+    const timeDisplay = document.getElementById('summary-time-display');
+    const dateDisplay = document.getElementById('summary-date-display');
+    const passengerMultiply = document.getElementById('passenger-multiply');
+    const checkoutBtn = document.getElementById('confirm-booking-btn');
+
+    const FEES = 2.00;
+
+    function updateSummary() {
+      let selectedSeat = document.querySelector('input[name="seat-class"]:checked');
+      let selectedTime = document.querySelector('input[name="time-slot"]:checked');
+      let passengers = parseInt(passengerSelect.value);
+      
+      let basePrice = parseFloat(selectedSeat.value) * passengers;
+      let seatName = selectedSeat.getAttribute('data-name');
+      
+      seatTitleDisplay.textContent = seatName;
+      timeDisplay.textContent = `ម៉ោងចេញដំណើរ: ${selectedTime.value}`;
+      dateDisplay.textContent = `កាលបរិច្ឆេទ: ${departureInput.value}`;
+      passengerMultiply.textContent = passengers;
+      
+      basePriceDisplay.textContent = `$${basePrice.toFixed(2)}`;
+      totalPriceDisplay.textContent = `$${(basePrice + FEES).toFixed(2)}`;
+    }
+
+    seatRadios.forEach(radio => radio.addEventListener('change', updateSummary));
+    timeRadios.forEach(radio => radio.addEventListener('change', updateSummary));
+    passengerSelect.addEventListener('change', updateSummary);
+    departureInput.addEventListener('change', updateSummary);
+
+    checkoutBtn.addEventListener('click', () => {
+      window.location.href = "trainpayment-success.html";
+    });
+
+    updateSummary();
+  </script>
+</body>
+</html>

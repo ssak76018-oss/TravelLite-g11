@@ -1,0 +1,342 @@
+
+
+/* Page Layout Blueprint Setup */
+.detail-container {
+  max-width: 1200px;
+  margin: 110px auto 60px auto;
+  padding: 0 20px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+#main-view {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.thumbnail-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.thumbnail-row .thumb {
+  width: 110px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0.6;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.thumbnail-row .thumb.active, .thumbnail-row .thumb:hover {
+  opacity: 1;
+  border-color: #2b6cb0;
+}
+
+.info-block, .description-block, .matrix-block, .itinerary-block, .location-block, .reviews-block {
+  margin-top: 35px;
+}
+
+.info-block h2, .description-block h2, .matrix-block h2, .itinerary-block h2, .location-block h2, .reviews-block h2 {
+  color: #1a365d;
+  font-size: 1.35rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.highlight-card {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.highlight-card i {
+  color: #2b6cb0;
+  font-size: 1.2rem;
+}
+
+.section-divider {
+  border: 0;
+  border-top: 1px solid #edf2f7;
+  margin: 35px 0;
+}
+
+/* NEW CONTENT LAYOUTS 1: Inclusions / Exclusions Matrix */
+.matrix-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.matrix-col {
+  padding: 20px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #e2e8f0;
+}
+
+.matrix-col h3 {
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.matrix-col.inclusion h3 { color: #2f855a; }
+.matrix-col.exclusion h3 { color: #c53030; }
+
+.matrix-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.95rem;
+}
+
+.matrix-col.inclusion ul i { color: #48bb78; margin-right: 5px; }
+.matrix-col.exclusion ul i { color: #f56565; margin-right: 5px; }
+
+/* NEW CONTENT LAYOUTS 2: Vertical Roadmap Timeline */
+.timeline {
+  position: relative;
+  border-left: 3px solid #e2e8f0;
+  padding-left: 20px;
+  margin-left: 10px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -28px;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #2b6cb0;
+  border: 2px solid white;
+}
+
+.time-stamp {
+  font-weight: 700;
+  color: #2b6cb0;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.timeline-content h4 {
+  color: #2d3748;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.timeline-content p {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+/* Mapping Card Mocks Layout */
+.location-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.map-mock {
+  background: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 30px;
+  color: #4a5568;
+}
+
+.map-mock i {
+  font-size: 2.5rem;
+  color: #2b6cb0;
+}
+
+.location-details { padding: 25px; }
+
+/* NEW CONTENT LAYOUTS 3: User Feedbacks Framework */
+.review-item {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.review-header img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.review-header h4 { font-size: 0.95rem; color: #2d3748; }
+.review-date { font-size: 0.8rem; color: #a0aec0; }
+
+.review-stars {
+  margin-left: auto;
+  color: #f6e05e;
+  font-size: 0.85rem;
+}
+
+.review-text {
+  color: #4a5568;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Booking Forms Sidebar Engine Panel styling */
+.booking-widget {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 25px;
+  position: sticky;
+  top: 100px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+
+.widget-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.price-accent {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #2b6cb0;
+}
+
+.price-accent small { font-size: 0.9rem; color: #718096; }
+
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.form-group input[type="date"] {
+  padding: 12px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+}
+
+.counter-input {
+  display: flex;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.counter-input button {
+  width: 50px;
+  background: #edf2f7;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.counter-input input {
+  flex: 1;
+  text-align: center;
+  border: none;
+  padding: 12px;
+  font-weight: 600;
+}
+
+.addons-area h3 { font-size: 0.9rem; margin: 15px 0 10px 0; }
+
+.addon-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.cost-summary {
+  background: #f7fafc;
+  padding: 15px;
+  border-radius: 6px;
+  margin-top: 20px;
+  border: 1px dashed #cbd5e0;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.grand-total { color: #2b6cb0; font-size: 1.15rem; }
+
+.proceed-booking-btn {
+  width: 100%;
+  background: #2b6cb0;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.proceed-booking-btn:hover { background: #1a365d; }
+
+/* Responsive Grid Adaptation Rules */
+@media (max-width: 768px) {
+  .detail-container { margin-top: 90px; }
+  .detail-grid { grid-template-columns: 1fr; gap: 30px; }
+  .booking-widget { position: static; width: 100%; }
+  .matrix-grid, .location-card { grid-template-columns: 1fr; }
+}

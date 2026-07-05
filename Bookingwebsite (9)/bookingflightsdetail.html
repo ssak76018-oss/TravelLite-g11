@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>លម្អិតការកក់ជើងហោះហើរ - BookEase</title>
+  
+  <link rel="stylesheet" href="./Assets/CSS/flightsdetail/bookflightsdetail.css">
+  <link rel="stylesheet" href="./Assets/CSS/globalstyle.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+</head>
+
+<body>
+
+
+<header class="navbar">
+  
+  <!-- REPLACED: This single label serves as both the container and the trigger -->
+  <label for="menu-toggle" class="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </label>
+
+  <!-- 1. BRAND LOGO SECTION -->
+  <a href="homepage3.html">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="BookEase Logo" class="logo">
+  </a>
+
+  <!-- 2. SITE NAVIGATION LINKS SECTION -->
+  <nav>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle"> 
+    <div class="nav-links">
+      <a href="homepage3.html">ទំព័រដើម</a>
+      <a href="flight.html" class="active-tab">ជើងហោះហើរ</a>
+      <a href="hotel.html">សណ្ឋាគារ</a>
+      <a href="train.html">រថភ្លើង</a>
+      <a href="car.html">រថយន្ត</a>
+      <a href="attraction.html">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </div>
+  </nav>
+
+  <!-- 3. USER UTILITY BADGE -->
+  <a class="small-profile" href="profile3.html">
+    <div class="profile">
+      <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+      <span>គណនី</span>
+    </div>
+  </a>
+
+</header>
+  <main class="booking-container" data-aos="fade-up" data-aos-duration="800">
+    
+    <div class="booking-left">
+      
+      <div class="booking-card">
+        <h2 class="card-title"><i class="fa-solid fa-calendar-days"></i> ជ្រើសរើសថ្ងៃខែធ្វើដំណើរ</h2>
+        <div class="grid-2-col">
+          <div class="input-box">
+            <label>ថ្ងៃចាកចេញ (Departure Date)</label>
+            <input type="date" id="departure-date" value="2026-07-15">
+          </div>
+          <div class="input-box">
+            <label>ថ្ងៃត្រឡប់មកវិញ (Arrival/Return Date)</label>
+            <input type="date" id="arrival-date" value="2026-07-22">
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-card">
+        <h2 class="card-title"><i class="fa-solid fa-plane-departure"></i> ក្រុមហ៊ុនអាកាសចរណ៍ (Airlines)</h2>
+        <p style="color: #718096; margin-bottom: 15px; font-size: 0.9rem;">តម្លៃបង្ហាញជាតម្លៃមូលដ្ឋានម្នាក់</p>
+        
+        <div class="airline-options">
+          <label class="airline-item">
+            <input type="radio" name="airline" value="420" data-name="Cambodia Angkor Air" checked>
+            <div class="airline-details">
+              <span class="airline-name"><i class="fa-solid fa-plane"></i> Cambodia Angkor Air</span>
+              <span class="airline-price">$420</span>
+            </div>
+          </label>
+
+          <label class="airline-item">
+            <input type="radio" name="airline" value="580" data-name="Singapore Airlines">
+            <div class="airline-details">
+              <span class="airline-name"><i class="fa-solid fa-plane"></i> Singapore Airlines</span>
+              <span class="airline-price">$580</span>
+            </div>
+          </label>
+
+          <label class="airline-item">
+            <input type="radio" name="airline" value="650" data-name="Japan Airlines">
+            <div class="airline-details">
+              <span class="airline-name"><i class="fa-solid fa-plane"></i> Japan Airlines</span>
+              <span class="airline-price">$650</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div class="booking-card">
+        <h2 class="card-title"><i class="fa-solid fa-circle-info"></i> លក្ខខណ្ឌនៃការហោះហើរ (Flight Conditions)</h2>
+        <ul class="conditions-list">
+          <li><i class="fa-solid fa-suitcase-rolling text-blue"></i> វ៉ាលីយួរដៃហ្វ្រី 7kg (Cabin Baggage Included)</li>
+          <li><i class="fa-solid fa-briefcase text-blue"></i> វ៉ាលីផ្ញើ 23kg (Checked Baggage 23kg)</li>
+          <li><i class="fa-solid fa-rotate-left text-orange"></i> អាចប្តូរថ្ងៃហោះហើរបាន (មានថ្លៃសេវាបន្ថែម)</li>
+          <li><i class="fa-solid fa-ban text-red"></i> សំបុត្រប្រភេទនេះមិនអាចបង្វរលុយវិញបានទេ (Non-Refundable)</li>
+        </ul>
+      </div>
+
+      <div class="booking-card">
+        <h2 class="card-title"><i class="fa-solid fa-credit-card"></i> វិធីសាស្ត្រទូទាត់ប្រាក់ (Payment Method)</h2>
+        <div class="payment-methods">
+          <label class="payment-radio">
+            <input type="radio" name="payment" value="card" checked>
+            <div class="payment-box">
+              <i class="fa-solid fa-credit-card"></i>
+              <span>កាតឥណទាន (Card / Visa / Mastercard)</span>
+            </div>
+          </label>
+          
+          <label class="payment-radio">
+            <input type="radio" name="payment" value="cash">
+            <div class="payment-box">
+              <i class="fa-solid fa-money-bill-wave"></i>
+              <span>លុយសុទ្ធ / ស្កែន ABA (Cash / KHQR)</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="booking-right-summary">
+      <div class="summary-card">
+        <h3>សង្ខេបការចំណាយ</h3>
+        <hr>
+        <div class="summary-route">
+          <strong id="summary-airline-title">Cambodia Angkor Air</strong>
+          <p>ភ្នំពេញ (PNH) → តូក្យូ (NRT)</p>
+          <p style="font-size: 0.85rem; color: #4a5568;" id="summary-dates-display">កាលបរិច្ឆេទ: 15 កក្កដា 2026</p>
+        </div>
+        
+        <div class="price-row">
+          <span>តម្លៃសំបុត្រមូលដ្ឋាន</span>
+          <span id="base-price-display">$420.00</span>
+        </div>
+        <div class="price-row">
+          <span>ពន្ធ និងកម្រៃសេវា (Tax & Fees)</span>
+          <span>$45.00</span>
+        </div>
+        
+        <hr>
+        <div class="price-row total-row">
+          <span>តម្លៃសរុប (Total with Tax)</span>
+          <span id="total-price-display">$465.00</span>
+        </div>
+
+        <button class="checkout-btn" id="confirm-booking-btn">បញ្ជាក់ការកក់ឥឡូវនេះ</button>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="logo">TRAVELITE</h2>
+        <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>តំណភ្ជាប់រហ័ស</h3>
+        <ul>
+          <li><a href="#">ទំព័រដើម</a></li>
+          <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+          <li><a href="#">ការកក់ទុក</a></li>
+          <li><a href="#">ការផ្តល់ជូនពិសេស</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ផ្នែកគាំទ្រ</h3>
+        <ul>
+          <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+          <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+          <li><a href="#">លក្ខខណ្ឌផ្សេងៗ</a></li>
+          <li><a href="#">គោលការណ៍ឯកជនភាព</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ទាក់ទងមកយើង</h3>
+        <p>អ៊ីមែល៖ support@travelite.com</p>
+        <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+        <div class="social-icons">
+          <a href="#">ហ្វេសប៊ុក (Facebook)</a>
+          <a href="#">អ៊ិនស្តាក្រាម (Instagram)</a>
+          <a href="#">ធ្វីតធ័រ (Twitter)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </div>
+  </footer>
+
+  <script>
+    AOS.init({ once: true });
+
+    // Grab elements
+    const airlineRadios = document.querySelectorAll('input[name="airline"]');
+    const basePriceDisplay = document.getElementById('base-price-display');
+    const totalPriceDisplay = document.getElementById('total-price-display');
+    const airlineTitleDisplay = document.getElementById('summary-airline-title');
+    const departureInput = document.getElementById('departure-date');
+    const arrivalInput = document.getElementById('arrival-date');
+    const datesDisplay = document.getElementById('summary-dates-display');
+    const checkoutBtn = document.getElementById('confirm-booking-btn');
+
+    const TAX_FEES = 45;
+
+    function updateSummary() {
+      // Find selected airline
+      let selectedAirline = document.querySelector('input[name="airline"]:checked');
+      let basePrice = parseFloat(selectedAirline.value);
+      let airlineName = selectedAirline.getAttribute('data-name');
+      
+      // Update DOM values
+      airlineTitleDisplay.textContent = airlineName;
+      basePriceDisplay.textContent = `$${basePrice.toFixed(2)}`;
+      totalPriceDisplay.textContent = `$${(basePrice + TAX_FEES).toFixed(2)}`;
+      
+      // Update dates display preview
+      if (departureInput.value && arrivalInput.value) {
+        datesDisplay.textContent = `ថ្ងៃចេញដំណើរ: ${departureInput.value} ដល់ ${arrivalInput.value}`;
+      }
+    }
+
+    // Attach Event Listeners
+    airlineRadios.forEach(radio => {
+      radio.addEventListener('change', updateSummary);
+    });
+    departureInput.addEventListener('change', updateSummary);
+    arrivalInput.addEventListener('change', updateSummary);
+
+    // Initial load setup
+    updateSummary();
+
+    // Submit handler simulation
+    checkoutBtn.addEventListener('click', () => {
+      const paymentMethod = document.querySelector('input[name="payment"]:checked').value;
+      alert(`ការកក់បានជោគជ័យ! បង់ប្រាក់តាមវិធីសាស្ត្រ: ${paymentMethod === 'card' ? 'កាតឥណទាន' : 'លុយសុទ្ធ / ABA KHQR'}`);
+    });
+    // Locate the submit handler at the bottom of your booking-details.html page and replace it with:
+checkoutBtn.addEventListener('click', () => {
+  // Redirects directly to your newly built ticket confirmation page!
+  window.location.href = "bookingflightsuccess.html";
+});
+  </script>
+</body>
+</html>

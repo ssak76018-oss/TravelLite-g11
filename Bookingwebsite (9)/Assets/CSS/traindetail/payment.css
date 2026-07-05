@@ -1,0 +1,279 @@
+
+
+/* ==========================================================================
+   2. PROGRESS STEPS INDICATOR
+   ========================================================================== */
+.steps-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 500px;
+  margin: 40px auto 0 auto;
+  padding: 0 20px;
+}
+
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.8rem;
+  color: #a0aec0;
+  font-weight: 500;
+}
+
+.step-icon {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  color: #718096;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.step-item.completed .step-icon {
+  background: #ebf8ff;
+  color: #2b6cb0;
+}
+
+.step-item.active .step-icon {
+  background: #38a169;
+  color: white;
+}
+
+.step-item.active span {
+  color: #38a169;
+  font-weight: 600;
+}
+
+.step-divider {
+  flex: 1;
+  height: 2px;
+  background: #e2e8f0;
+  margin: 0 10px;
+  transform: translateY(-12px);
+}
+
+.step-divider.completed {
+  background: #3182ce;
+}
+
+/* ==========================================================================
+   3. SUCCESS CONTAINER & CARD
+   ========================================================================== */
+.success-container {
+  flex: 1;
+  max-width: 600px;
+  width: 100%;
+  margin: 30px auto 60px auto;
+  padding: 0 20px;
+}
+
+.success-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border-top: 6px solid #38a169;
+}
+
+.success-icon {
+  font-size: 4.5rem;
+  color: #38a169;
+  margin-bottom: 15px;
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+h2 {
+  color: #1a365d;
+  margin-bottom: 10px;
+  font-size: 1.6rem;
+}
+
+.subtitle {
+  color: #718096;
+  margin-bottom: 30px;
+  font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   4. DETAIL BOX & TICKET LOOK
+   ========================================================================== */
+.detail-box {
+  background: #f7fafc;
+  border: 1px solid #edf2f7;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.box-title {
+  font-weight: 600;
+  color: #1a365d;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  font-size: 0.95rem;
+}
+
+.detail-row span:first-child {
+  color: #718096;
+}
+
+.detail-row span:last-child {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.highlight-text {
+  color: #2b6cb0 !important;
+}
+
+.text-blue { color: #2b6cb0; }
+
+/* Boarding Pass Flight/Train Ticket Style Layout */
+.ticket-style {
+  background: #ffffff;
+  border: 2px dashed #cbd5e0;
+  position: relative;
+}
+
+.ticket-route {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 10px 0;
+}
+
+.station {
+  display: flex;
+  flex-direction: column;
+}
+
+.station-code {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1a365d;
+}
+
+.station-name {
+  font-size: 0.85rem;
+  color: #718096;
+}
+
+.route-line {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin: 0 15px;
+}
+
+.route-line i {
+  color: #2b6cb0;
+  background: white;
+  padding: 0 8px;
+  z-index: 2;
+}
+
+.route-line .line {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  height: 2px;
+  background: #e2e8f0;
+  z-index: 1;
+}
+
+.ticket-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+  background: #f7fafc;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.grid-cell {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid-cell span {
+  font-size: 0.75rem;
+  color: #a0aec0;
+  margin-bottom: 2px;
+}
+
+.grid-cell strong {
+  font-size: 1rem;
+  color: #2d3748;
+}
+
+/* ==========================================================================
+   5. ACTION BUTTONS & RESPONSIVE DESIGN
+   ========================================================================== */
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.action-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.home-btn {
+  background: #2b6cb0;
+  color: white;
+  border: none;
+}
+
+.home-btn:hover {
+  background: #1a365d;
+}
+
+.print-btn {
+  background: transparent;
+  color: #2b6cb0;
+  border: 1px solid #2b6cb0;
+}
+
+.print-btn:hover {
+  background: #ebf8ff;
+}
+
+/* Animations */
+@keyframes popIn {
+  0% { transform: scale(0); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}

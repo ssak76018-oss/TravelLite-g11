@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Attractions & Tourism - Travelite</title>
+
+  <!-- Correct workspace path to your stylesheet -->
+  <link rel="stylesheet" href="./Assets/CSS/attractiondetail/attraction.css">
+  <link rel="stylesheet" href="./Assets/CSS/globalheader.css">
+
+  <!-- Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+  <!-- AOS CSS Animation Framework -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="./Assets/JS/attractions.js">
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true
+    });
+  </script>
+
+  <script src="./Assets/JS/attractions.js"></script>
+</head>
+
+<body>
+
+<div class="global-header-wrap">
+  <header class="navbar">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="Travelite Logo" class="logo">
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" hidden>
+
+    <div class="navbar-right-group" style="display: flex; align-items: center; gap: 15px;">
+      
+      <a class="small-profile2" href="profile3.html">
+        <div class="profile">
+          <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+          <span>គណនី</span>
+        </div>
+      </a>
+
+      <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+    </div>
+
+    <nav class="nav-links">
+      <a href="homepage3.html">ទំព័រដើម</a>
+      <a href="flight.html">ជើងហោះហើរ</a>
+      <a href="hotel.html">សណ្ឋាគារ</a>
+      <a href="train.html">រថភ្លើង</a>
+      <a href="car.html">រថយន្ត</a>
+      <a href="attraction.html" class="active-tab">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </nav>
+
+    <a class="small-profile" href="profile3.html">
+      <div class="profile">
+        <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+        <span>ប្រវត្តិរូប</span>
+      </div>
+    </a>
+  </header>
+</div>
+
+  <!-- HERO SECTION WITH ADVENTURE / TOURISM BACKGROUND -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+      <h1>ស្វែងយល់ពីបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាន</h1>
+      <p>រុករក​ដំណើរ​ទេសចរណ៍​ថ្ងៃ​ដែល​ទទួល​បាន​ចំណាត់​ថ្នាក់​កំពូល កន្លែង​សម្គាល់​វប្បធម៌ ជុំវិញ​ពិភពលោក។</p>
+    </div>
+  </section>
+
+  <!-- RESPONSIVE SEARCH FORM BOX -->
+  <section class="search-section">
+    <div class="search-box" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="800">
+
+      <div class="trip-type">
+        <button class="active">អ្វីដែលគួរធ្វើបំផុត</button>
+        <button>ដំណើរកម្សាន្តប្រចាំថ្ងៃ</button>
+        <button>វប្បធម៌ និងសារមន្ទីរ</button>
+      </div>
+
+      <div class="attractions-form">
+        <div class="input-box">
+          <label>តើអ្នកចង់ទៅណា?</label>
+          <input type="text" placeholder="e.g., Angkor Wat, Eiffel Tower, Kyoto">
+        </div>
+
+        <div class="input-box">
+          <label>ចាប់ពីថ្ងៃទី</label>
+          <input type="date">
+        </div>
+
+        <div class="input-box">
+          <label>ដល់ថ្ងៃទី</label>
+          <input type="date">
+        </div>
+
+        <div class="input-box">
+          <label>ប្រភេទ</label>
+          <select>
+            <label>ប្រភេទ</label>
+            <option>សកម្មភាពទាំងអស់</option>
+            <option>ការផ្សងព្រេង និងធម្មជាតិ</option>
+            <option>ប្រវត្តិសាស្ត្រ និងវប្បធម៌</option>
+            <option>ម្ហូបអាហារ និងសិល្បៈចម្អិនម្ហូប</option>
+          </select>
+        </div>
+
+        <div class="input-box">
+          <label>កាតអនុញ្ញាត / សំបុត្</label>
+          <select>
+            <option>សំបុត្រ 1</option>
+            <option>សំបុត្រ 2</option>
+            <option>ក្រុម (4+)</option>
+          </select>
+        </div>
+
+        <button class="search-btn">
+          ស្វែងរកសកម្មភាព
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- POPULAR ATTRACTIONS SECTION -->
+  <section class="attractions-section">
+    <div class="section-title" data-aos="fade-right">
+      <h2>បទពិសោធន៍លំដាប់ពិភពលោក</h2>
+      <a href="#">មើលកម្មវិធីកម្សាន្តទាំងអស់</a>
+    </div>
+
+    <div class="attractions-grid">
+
+      <!-- CARD 1 -->
+      <div class="attraction-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="attraction-image">
+          <img src="https://i.pinimg.com/1200x/6c/56/cf/6c56cfe52412aab75035199bbb52180c.jpg" alt="Angkor Wat">
+        </div>
+        <div class="attraction-info">
+          <div class="top-row">
+            <h3>កញ្ចប់ទស្សនាថ្ងៃរះនៅអង្គរវត្ត</h3>
+            <span>$45</span>
+          </div>
+          <p>ចូលរួមទស្សនាទិដ្ឋភាពថ្ងៃរះដ៏អស្ចារ្យ ពីលើវិមានសាសនាដ៏ធំបំផុតនៅលើពិភពលោក ជាមួយមគ្គុទ្ទេសក៍ជំនាញប្រវត្តិសាស្ត្រក្នុងស្រុក។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-clock"></i> 8 ម៉៉ោង</span>
+            <span><i class="fa-solid fa-star"></i> 5.0 (2.4k ការវាយតម្លៃ)</span>
+          </div>
+          <a href="attractiondetail.html"><button>កក់កម្មវិធីកម្សាន្ត</button></a>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="attraction-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="attraction-image">
+          <img src="https://i.pinimg.com/736x/fd/5f/2f/fd5f2fceff07c72a66d0f30838c5c5ab.jpg" alt="Mt Fuji">
+        </div>
+        <div class="attraction-info">
+          <div class="top-row">
+            <h3>ភ្នំហ្វូជី និងតំបន់ហាកូណេ</h3>
+            <span>$85</span>
+          </div>
+          <p>ចូលរួមទស្សនាទិដ្ឋភាពដ៏អស្ចារ្យ នៃភ្នំហ្វូជី និងតំបន់ហាកូណេ ជាមួយការធ្វើដំណើរតាមរយៈ ropeway និងការវាយតម្លៃពីអ្នកទាំងអស់។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-clock"></i> 10 ម៉៉ោង</span>
+            <span><i class="fa-solid fa-star"></i> 4.8 (1.8k ការវាយតម្លៃ)</span>
+          </div>
+          <a href="attractiondetail.html"><button>កក់កម្មវិធីកម្សាន្ត</button></a>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="attraction-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="attraction-image">
+          <img src="https://i.pinimg.com/1200x/3a/04/15/3a04153b3305b4b20325c768cb8ff85c.jpg" alt="Colosseum">
+        </div>
+        <div class="attraction-info">
+          <div class="top-row">
+            <h3>វិមានកូឡូស៊ីអូម និងទីលានរ៉ូម៉ាំងហ្វូរ៉ុម</h3>
+            <span>$38</span>
+          </div>
+          <p>ដើរចូលទៅកាន់យុគសម័យបុរាណភ្លាមៗ ដោយមិនបាច់ចំណាយពេលតម្រង់ជួរវែងឆ្ងាយ ជាមួយសំបុត្រចូលទស្សនាអាទិភាព និងការបកស្រាយលម្អិតតាមរយៈកាសស្តាប់ត្រចៀក។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-clock"></i> 3 ម៉៉ោង</span>
+            <span><i class="fa-solid fa-star"></i> 4.9 (4.1k ការវាយតម្លៃ)</span>
+          </div>
+          <a href="attractiondetail.html"><button>កក់កម្មវិធីកម្សាន្ត</button></a>
+        </div>
+      </div>
+
+      <div class="attraction-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="attraction-image">
+          <img src="https://i.pinimg.com/736x/34/97/6c/34976c983d83e694791a92b985f120a5.jpg" alt="Angkor Wat">
+        </div>
+        <div class="attraction-info">
+          <div class="top-row">
+            <h3>ប៉មអ៊ីហ្វែល</h3>
+            <span>$45</span>
+          </div>
+          <p>និមិត្តរូបលំដាប់ពិភពលោកនៃទីក្រុងប៉ារីស ដែលជាតំបន់ទេសចរណ៍បែបរ៉ូមែនទិកបំផុត ផ្ដល់នូវទិដ្ឋភាពទីក្រុងទាំងមូលពីលើអាកាស និងការលម្អដោយភ្លើងពណ៌យ៉ាងស្រស់ស្អាតនាពេលរាត្រី។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-clock"></i> 8 ម៉៉ោង</span>
+            <span><i class="fa-solid fa-star"></i> 5.0 (2.4k ការវាយតម្លៃ)</span>
+          </div>
+          <a href="attractiondetail.html"><button>កក់កម្មវិធីកម្សាន្ត</button></a>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="attraction-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="attraction-image">
+          <img src="https://i.pinimg.com/1200x/2c/8b/18/2c8b18a95b82a7b9057733d6aca9f87d.jpg" alt="Mt Fuji">
+        </div>
+        <div class="attraction-info">
+          <div class="top-row">
+            <h3>កោះសានតូរីនី</h3>
+            <span>$85</span>
+          </div>
+          <p>ភ្នំភ្លើងដ៏ពិសិដ្ឋ និងជាតំណាងនៃប្រទេសជប៉ុន ដែលលេចធ្លោខ្លាំងជាមួយកំពូលភ្នំគ្របដណ្តប់ដោយព្រិលពណ៌សស្អាត ហ៊ុមព័ទ្ធទៅដោយបឹងដ៏ស្ងប់ស្ងាត់ និងផ្កាសាគូរ៉ារីកស្គុះស្គាយ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-clock"></i> 10 ម៉៉ោង</span>
+            <span><i class="fa-solid fa-star"></i> 4.8 (1.8k ការវាយតម្លៃ)</span>
+          </div>
+          <a href="attractiondetail.html"><button>កក់កម្មវិធីកម្សាន្ត</button></a>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="attraction-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="attraction-image">
+          <img src="https://i.pinimg.com/1200x/ff/2d/e3/ff2de3cae2cb3a174558f8734348e695.jpg" alt="Colosseum">
+        </div>
+        <div class="attraction-info">
+          <div class="top-row">
+            <h3>មហាកំផែងចិន</h3>
+            <span>$38</span>
+          </div>
+          <p>សំណង់ស្ថាបត្យកម្មដ៏មហិមារបស់មនុស្សជាតិ ដែលលាតសន្ធឹងកាត់តាមជួរភ្នំ និងព្រៃឈើដ៏ធំល្វឹងល្វើយ បង្ហាញពីប្រវត្តិសាស្ត្រដ៏យូរលង់ និងភាពអស្ចារ្យនៃយុគសម័យបុរាណ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-clock"></i> 3 ម៉៉ោង</span>
+            <span><i class="fa-solid fa-star"></i> 4.9 (4.1k ការវាយតម្លៃ)</span>
+          </div>
+          <a href="attractiondetail.html"><button>កក់កម្មវិធីកម្សាន្ត</button></a>
+        </div>
+      </div>
+
+
+      <div class="attraction-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="attraction-image">
+          <img src="https://i.pinimg.com/1200x/09/00/40/090040eaf7fbd6c11727acd0524bc5f2.jpg" alt="Angkor Wat">
+        </div>
+        <div class="attraction-info">
+          <div class="top-row">
+            <h3>កោះបាលី</h3>
+            <span>$45</span>
+          </div>
+          <p>កោះឋានសួគ៌តំបន់ក្ដៅដែលសម្បូរទៅដោយឆ្នេរសមុទ្រដ៏ស្រស់ស្អាត វប្បធម៌ហិណ្ឌូដ៏រស់រវើក ព្រមទាំងវាលស្រែថ្នាក់ៗ (Rice Terraces) និងព្រៃព្រឹក្សាដ៏ខៀវស្រងាត់។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-clock"></i> 8 ម៉៉ោង</span>
+            <span><i class="fa-solid fa-star"></i> 5.0 (2.4k ការវាយតម្លៃ)</span>
+          </div>
+          <a href="attractiondetail.html"><button>កក់កម្មវិធីកម្សាន្ត</button></a>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="attraction-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="attraction-image">
+          <img src="https://i.pinimg.com/1200x/e5/49/ef/e549ef109db7253417617e31e3622c97.jpg" alt="Mt Fuji">
+        </div>
+        <div class="attraction-info">
+          <div class="top-row">
+            <h3>ជ្រលងភ្នំ Grand Canyon</h3>
+            <span>$85</span>
+          </div>
+          <p>អច្ឆរិយវត្ថុធម្មជាតិដ៏ធំធេង បង្កើតឡើងដោយការហូរច្រោះនៃទន្លេកូឡូរ៉ាដូ រាប់លានឆ្នាំមកហើយ បង្កើតបានជាជញ្ជាំងថ្មដាពណ៌ក្រហមក្រឡាៗ ដ៏អស្ចារ្យរកកន្លែងប្រៀបផ្ទឹមមិនបាន។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-clock"></i> 10 ម៉៉ោង</span>
+            <span><i class="fa-solid fa-star"></i> 4.8 (1.8k ការវាយតម្លៃ)</span>
+          </div>
+          <a href="attractiondetail.html"><button>កក់កម្មវិធីកម្សាន្ត</button></a>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="attraction-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="attraction-image">
+          <img src="https://i.pinimg.com/1200x/70/1b/1b/701b1b9f220a5c10a4c2bbaa585d1caa.jpg" alt="Colosseum">
+        </div>
+        <div class="attraction-info">
+          <div class="top-row">
+            <h3>ទីក្រុងរ៉ូមបុរាណ</h3>
+            <span>$38</span>
+          </div>
+          <p>សារមន្ទីររស់កណ្តាលវាល ដែលសម្បូរទៅដោយសំណង់ប្រវត្តិសាស្ត្រល្បីៗ ដូចជាស្តាតប្រយុទ្ធ Colosseum និងប្រភពទឹក Trevi ល្អឥតខ្ចោះសម្រាប់អ្នកស្រលាញ់សិល្បៈ និងប្រវត្តិសាស្ត្រអឺរ៉ុប។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-clock"></i> 3 ម៉៉ោង</span>
+            <span><i class="fa-solid fa-star"></i> 4.9 (4.1k ការវាយតម្លៃ)</span>
+          </div>
+          <a href="attractiondetail.html"><button>កក់កម្មវិធីកម្សាន្ត</button></a>
+        </div>
+      </div>
+
+
+
+    </div>
+  </section>
+
+    <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="logo">TRAVELITE</h2>
+        <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>តំណភ្ជាប់រហ័ស</h3>
+        <ul>
+          <li><a href="#">ទំព័រដើម</a></li>
+          <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+          <li><a href="#">ការកក់ទុក</a></li>
+          <li><a href="#">ការផ្តល់ជូនពិសេស</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ផ្នែកគាំទ្រ</h3>
+        <ul>
+          <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+          <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+          <li><a href="#">លក្ខខណ្ឌផ្សេងៗ</a></li>
+          <li><a href="#">គោលការណ៍ឯកជនភាព</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ទាក់ទងមកយើង</h3>
+        <p>អ៊ីមែល៖ support@travelite.com</p>
+        <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+        <div class="social-icons">
+          <a href="#">ហ្វេសប៊ុក (Facebook)</a>
+          <a href="#">អ៊ិនស្តាក្រាម (Instagram)</a>
+          <a href="#">ធ្វីតធ័រ (Twitter)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </div>
+  </footer>
+
+  <!-- AOS Framework Initialization -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true
+    });
+  </script>
+
+
+
+
+</body>
+</html>

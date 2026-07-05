@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ការកក់សំបុត្ររថភ្លើង - Travelite</title>
+
+  <link rel="stylesheet" href="./Assets/CSS/traindetail/train.css">
+  <link rel="stylesheet" href="./Assets/CSS/globalheader.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script src="./Assets/JS/train.js"></script>
+</head>
+
+<body>
+
+<div class="global-header-wrap">
+  <header class="navbar">
+    <img src="./Assets/Images/Form-Page/logo.png" alt="Travelite Logo" class="logo">
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" hidden>
+
+    <div class="navbar-right-group" style="display: flex; align-items: center; gap: 15px;">
+      
+      <a class="small-profile2" href="profile3.html">
+        <div class="profile">
+          <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+          <span>គណនី</span>
+        </div>
+      </a>
+
+      <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+    </div>
+
+    <nav class="nav-links">
+      <a href="homepage3.html">ទំព័រដើម</a>
+      <a href="flight.html">ជើងហោះហើរ</a>
+      <a href="hotel.html">សណ្ឋាគារ</a>
+      <a href="train.html" class="active-tab">រថភ្លើង</a>
+      <a href="car.html">រថយន្ត</a>
+      <a href="attraction.html">តំបន់ទេសចរណ៍</a>
+      <a href="aboutus.html">អំពីយើង</a>
+    </nav>
+
+    <a class="small-profile" href="profile3.html">
+      <div class="profile">
+        <img src="./Assets/Images/H0358 (1).jpg" alt="User Profile">
+        <span>ប្រវត្តិរូប</span>
+      </div>
+    </a>
+  </header>
+</div>
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+      <h1>កក់ការធ្វើដំណើរតាមផ្លូវរថភ្លើងបន្ទាប់របស់អ្នក</h1>
+      <p>ស្វែងរកផ្លូវធ្វើដំណើរដ៏ស្រស់ស្អាត និងខ្សែរថភ្លើងល្បឿនលឿនទូទាំងពិភពលោក ប្រកបដោយភាពងាយស្រួល ភាពជាក់លាក់ និងទិដ្ឋភាពដ៏ស្រស់ត្រកាលតាមបង្អួចកញ្ចក់។</p>
+    </div>
+  </section>
+
+  <section class="search-section">
+    <div class="search-box" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="800">
+
+      <div class="trip-type">
+        <button class="active">ជើងម្ខាង</button>
+        <button>ទៅមក</button>
+        <button>កាតធ្វើដំណើររថភ្លើង (Rail Pass)</button>
+      </div>
+
+      <div class="train-form">
+        <div class="input-box">
+          <label>មកពី (ស្ថានីយ)</label>
+          <input type="text" placeholder="លីនដុន King's Cross">
+        </div>
+
+        <div class="input-box">
+          <label>ទៅកាន់ (ស្ថានីយ)</label>
+          <input type="text" placeholder="អេឌីនប៊ឺគ Waverley">
+        </div>
+
+        <div class="input-box">
+          <label>ថ្ងៃចេញដំណើរ</label>
+          <input type="date">
+        </div>
+
+        <div class="input-box">
+          <label>ថ្ងៃត្រឡប់មកវិញ (ស្រេចចិត្ត)</label>
+          <input type="date">
+        </div>
+
+        <div class="input-box">
+          <label>ចំនួនសំបុត្រ និងប្រភេទថ្នាក់</label>
+          <select>
+            <option>អ្នកដំណើរ ១ នាក់, ថ្នាក់ធម្មតា</option>
+            <option>អ្នកដំណើរ ២ នាក់, ថ្នាក់ធម្មតា</option>
+            <option>អ្នកដំណើរ ១ នាក់, ថ្នាក់ដំបូង (First Class)</option>
+          </select>
+        </div>
+
+        <button class="search-btn">
+          ស្វែងរកជើងរថភ្លើង
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="trains-section">
+    <div class="section-title" data-aos="fade-right">
+      <h2>ខ្សែរថភ្លើងពេញនិយម</h2>
+      <a href="#">មើលទាំងអស់</a>
+    </div>
+
+    <div class="trains-grid">
+
+      <div class="train-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="train-image">
+          <img src="https://i.pinimg.com/736x/92/cd/d7/92cdd7b6f3013899cc36512861b8a59f.jpg" alt="Tokyo Train">
+        </div>
+        <div class="train-info">
+          <div class="top-row">
+            <h3>តូក្យូ → គីយ៉ូតូ</h3>
+            <span>$95</span>
+          </div>
+          <p>បទពិសោធន៍នៃការធ្វើដំណើរជាមួយរថភ្លើងល្បឿនលឿន Shinkansen ដ៏ល្បីល្បាញ ប្រកបដោយភាពទៀងទាត់ និងល្បឿនលឿនបំផុត។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-train-tram"></i> 2ម៉ោង 15នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 5.0</span>
+          </div>
+          <a href="traindetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <div class="train-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="train-image">
+          <img src="https://i.pinimg.com/1200x/75/8f/f1/758ff13dc77e60eb05a8ce89c466d468.jpg" alt="Paris Train">
+        </div>
+        <div class="train-info">
+          <div class="top-row">
+            <h3>ប៉ារីស → អាមស្ទែរដាំ</h3>
+            <span>$65</span>
+          </div>
+          <p>ការតភ្ជាប់សេវាកម្មរថភ្លើងល្បឿនលឿនដែលមានបំពាក់ Wi-Fi ឥតគិតថ្លៃ រន្ធដោតសាកថ្ម និងកៅអីអង្គុយដ៏ធំទូលាយ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-train"></i> 3ម៉ោង 20នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <a href="traindetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <div class="train-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="train-image">
+          <img src="https://i.pinimg.com/736x/9d/30/15/9d301503ba9b4b88c76fde4f8035a61a.jpg" alt="Swiss Train">
+        </div>
+        <div class="train-info">
+          <div class="top-row">
+            <h3>ហ្សូរីច → ហ្សឺម៉ាត</h3>
+            <span>$88</span>
+          </div>
+          <p>ការធ្វើដំណើរដ៏អស្ចារ្យកម្រិតប្រីមៀម ឆ្លងកាត់តំបន់ជួរភ្នំអាល់ដ៏ល្បីល្បាញ និងជ្រលងភ្នំដ៏ជ្រៅឆ្ងាយដាច់កន្ទុយភ្នែក។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-mountain-sun"></i> 3ម៉ោង 10នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <a href="traindetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <div class="train-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="train-image">
+          <img src="https://i.pinimg.com/1200x/85/64/1a/85641aeaa9298e44e2fefafed650dcc8.jpg" alt="Tokyo Train">
+        </div>
+        <div class="train-info">
+          <div class="top-row">
+            <h3>ស៊ីដនី → មែលប៊ន</h3>
+            <span>$95</span>
+          </div>
+          <p>ខ្សែរថភ្លើងអន្តរទីក្រុងដ៏ពេញនិយម ដែលរត់កាត់តាមតំបន់ជនបទប្រវត្តិសាស្ត្រ និងវាលស្មៅដ៏ធំល្វឹងល្វើយនៃឆ្នេរខាងកើតប្រទេសអូស្ត្រាលី។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-train-tram"></i> 2ម៉ោង 15នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 5.0</span>
+          </div>
+          <a href="traindetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <div class="train-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="train-image">
+          <img src="https://i.pinimg.com/736x/0d/1e/69/0d1e69df63b901c134dd8f67ed9dfb7b.jpg" alt="Paris Train">
+        </div>
+        <div class="train-info">
+          <div class="top-row">
+            <h3>អូសាកា → ហ៊ីរ៉ូស៊ីម៉ា</h3>
+            <span>$65</span>
+          </div>
+          <p>ខ្សែរថភ្លើងល្បឿនលឿន Shinkansen ភាគខាងលិច ដែលនាំអ្នកដំណើរឆ្ពោះទៅកាន់តំបន់ប្រវត្តិសាស្ត្រ និងកោះវប្បធម៌ដ៏ល្បីល្បាញលំដាប់ពិភពលោក។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-train"></i> 3ម៉ោង 20នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <a href="traindetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <div class="train-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="train-image">
+          <img src="https://i.pinimg.com/1200x/ba/35/4f/ba354f657d5131690f83496d8b44ae24.jpg" alt="Swiss Train">
+        </div>
+        <div class="train-info">
+          <div class="top-row">
+            <h3>ហ្វ្លរ៉ង់ → រ៉ូម</h3>
+            <span>$88</span>
+          </div>
+          <p>ខ្សែរថភ្លើងដ៏រ៉ូមែនទិក រត់កាត់តំបន់ Tuscany ដែលសម្បូរទៅដោយវាលទំពាំងបាយជូរ កូនភ្នំស្រស់ស្អាត និងភូមិបុរាណបែបអឺរ៉ុប។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-mountain-sun"></i> 3ម៉ោង 10នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <a href="traindetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <div class="train-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="train-image">
+          <img src="https://i.pinimg.com/1200x/97/b5/19/97b519f8d032524bb22d25b0caac4d80.jpg" alt="Tokyo Train">
+        </div>
+        <div class="train-info">
+          <div class="top-row">
+            <h3>កាន់ឌី → អែឡា</h3>
+            <span>$95</span>
+          </div>
+          <p>ខ្សែរថភ្លើងដែលល្បីខាងមានទេសភាពស្អាតបំផុតមួយក្នុងលោក ដោយរត់កាត់វាលចម្ការតែបៃតងខ្ចី ជួរភ្នំខ្ពស់ៗ និងស្ពានថ្មបុរាណកណ្តាលព្រៃភ្នំ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-train-tram"></i> 2ម៉ោង 15នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 5.0</span>
+          </div>
+          <a href="traindetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <div class="train-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="train-image">
+          <img src="https://i.pinimg.com/1200x/15/c4/5f/15c45fa4454e55a2737204546d2f99d6.jpg" alt="Paris Train">
+        </div>
+        <div class="train-info">
+          <div class="top-row">
+            <h3>បាងកក → ឈៀងម៉ៃ</h3>
+            <span>$65</span>
+          </div>
+          <p>ខ្សែរថភ្លើងពេលរាត្រីដ៏ពេញនិយមសម្រាប់អ្នកទេសចរ ដែលធ្វើដំណើរពីទីក្រុងទំនើបឆ្ពោះទៅកាន់តំបន់ភ្នំ វប្បធម៌ និងធម្មជាតិភាគខាងជើងប្រទេសថៃ</p>
+          <div class="details">
+            <span><i class="fa-solid fa-train"></i> 3ម៉ោង 20នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <a href="traindetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+      <div class="train-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="train-image">
+          <img src="https://i.pinimg.com/1200x/5f/b3/e9/5fb3e9b12a18cc1f59a16c0abe30e783.jpg" alt="Swiss Train">
+        </div>
+        <div class="train-info">
+          <div class="top-row">
+            <h3>ភ្នំពេញ → ប៉ោយប៉ែត</h3>
+            <span>$88</span>
+          </div>
+          <p>ខ្សែរថភ្លើងភាគខាងជើងរបស់កម្ពុជា ដែលរត់កាត់ខេត្តសំខាន់ៗជាច្រើន ផ្ដល់នូវទិដ្ឋភាពជីវភាពរស់នៅតាមជនបទ វាលស្រែធំល្វឹងល្វើយ និងតភ្ជាប់ទៅកាន់ព្រំដែនថៃ។</p>
+          <div class="details">
+            <span><i class="fa-solid fa-mountain-sun"></i> 3ម៉ោង 10នាទី</span>
+            <span><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <a href="traindetail.html"><button>កក់ឥឡូវនេះ</button></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2 class="logo">TRAVELITE</h2>
+        <p>វេទិកាដ៏គួរឱ្យទុកចិត្តរបស់អ្នកសម្រាប់ការកក់សណ្ឋាគារ ជើងហោះហើរ និងបទពិសោធន៍ដែលមិនអាចបំភ្លេចបាននៅទូទាំងពិភពលោក។</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>តំណភ្ជាប់រហ័ស</h3>
+        <ul>
+          <li><a href="#">ទំព័រដើម</a></li>
+          <li><a href="#">គោលដៅទេសចរណ៍</a></li>
+          <li><a href="#">ការកក់ទុក</a></li>
+          <li><a href="#">ការផ្តល់ជូនពិសេស</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ផ្នែកគាំទ្រ</h3>
+        <ul>
+          <li><a href="#">មជ្ឈមណ្ឌលជំនួយ</a></li>
+          <li><a href="#">សំណួរដែលសួរញឹកញាប់</a></li>
+          <li><a href="#">លក្ខខណ្ឌផ្សេងៗ</a></li>
+          <li><a href="#">គោលការណ៍ឯកជនភាព</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>ទាក់ទងមកយើង</h3>
+        <p>អ៊ីមែល៖ support@travelite.com</p>
+        <p>ទូរសព្ទ៖ +1 (234) 567-890</p>
+        <div class="social-icons">
+          <a href="#">ហ្វេសប៊ុក (Facebook)</a>
+          <a href="#">អ៊ិនស្តាក្រាម (Instagram)</a>
+          <a href="#">ធ្វីតធ័រ (Twitter)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travelite. រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true
+    });
+  </script>
+</body>
+</html>
